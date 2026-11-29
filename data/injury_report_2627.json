@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-28 10:44",
+ "generated": "2026-11-29 10:43",
  "teams": {
   "ATL": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Rafael Castro",
@@ -43,8 +43,8 @@
    ]
   },
   "BKN": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-28 05:30 PM ET",
+   "game_date": "2026-11-28",
    "players": [
     {
      "name": "Tyler Bilodeau",
@@ -74,8 +74,8 @@
    ]
   },
   "BOS": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Devin Carter",
@@ -89,18 +89,18 @@
     },
     {
      "name": "Mitchell Robinson",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "Injury/Illness - Illness"
     },
     {
      "name": "Amari Williams",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "G League - Two-Way"
     }
    ]
   },
   "CHA": {
-   "report": "2026-11-28 05:30 AM ET",
+   "report": "2026-11-28 05:30 PM ET",
    "game_date": "2026-11-28",
    "players": [
     {
@@ -110,7 +110,7 @@
     },
     {
      "name": "Grayson Allen",
-     "status": "Questionable",
+     "status": "Available",
      "reason": "Concussion Protocol"
     },
     {
@@ -125,7 +125,7 @@
     },
     {
      "name": "Ryan Kalkbrenner",
-     "status": "Probable",
+     "status": "Available",
      "reason": "Injury/Illness - Left Hip Soreness/Tightness"
     },
     {
@@ -141,7 +141,7 @@
    ]
   },
   "CHI": {
-   "report": "2026-11-28 05:30 AM ET",
+   "report": "2026-11-28 05:30 PM ET",
    "game_date": "2026-11-28",
    "players": [
     {
@@ -153,6 +153,11 @@
      "name": "Noa Essengue",
      "status": "Probable",
      "reason": "Injury/Illness - Right Thumb Sprain"
+    },
+    {
+     "name": "Josh Giddey",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Right Ankle Soreness"
     },
     {
      "name": "Norman Powell",
@@ -171,7 +176,7 @@
     },
     {
      "name": "Dailyn Swain",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "G League - On Assignment"
     },
     {
@@ -182,8 +187,8 @@
    ]
   },
   "CLE": {
-   "report": "2026-11-25 05:30 PM ET",
-   "game_date": "2026-11-25",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Zack Austin",
@@ -249,8 +254,8 @@
    ]
   },
   "DEN": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "DaRon Holmes II",
@@ -270,8 +275,8 @@
    ]
   },
   "DET": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Cade Cunningham",
@@ -296,18 +301,18 @@
     {
      "name": "Taurean Prince",
      "status": "Out",
-     "reason": "Injury/Illness - Right Arthroscopy"
+     "reason": "Injury/Illness - Right Knee Arthroscopy"
     },
     {
      "name": "Duncan Robinson",
-     "status": "Out",
+     "status": "Doubtful",
      "reason": "Injury/Illness - Left Quadriceps Strain"
     }
    ]
   },
   "GSW": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Jimmy Butler III",
@@ -328,16 +333,21 @@
      "name": "Kristaps Porzingis",
      "status": "Out",
      "reason": "Not With Team"
+    },
+    {
+     "name": "Gui Santos",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Left Knee Soreness"
     }
    ]
   },
   "HOU": {
-   "report": "2026-11-28 05:30 AM ET",
+   "report": "2026-11-28 05:30 PM ET",
    "game_date": "2026-11-28",
    "players": [
     {
      "name": "Steven Adams",
-     "status": "Questionable",
+     "status": "Out",
      "reason": "Injury/Illness - Right Patellofemoral Pain"
     },
     {
@@ -353,8 +363,8 @@
    ]
   },
   "IND": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-28 05:30 PM ET",
+   "game_date": "2026-11-28",
    "players": [
     {
      "name": "Johnny Furphy",
@@ -367,19 +377,14 @@
      "reason": "Injury/Illness - Left Hamstring Strain"
     },
     {
+     "name": "Quenton Jackson",
+     "status": "Out",
+     "reason": "Personal Reasons"
+    },
+    {
      "name": "T.J. McConnell",
      "status": "Questionable",
      "reason": "Injury/Illness - Left Hamstring Injury Management"
-    },
-    {
-     "name": "Larry Nance Jr.",
-     "status": "Probable",
-     "reason": "Injury/Illness - Right Ankle Bruise"
-    },
-    {
-     "name": "Kelly Oubre Jr.",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Right Hand Laceration"
     },
     {
      "name": "Ben Sheppard",
@@ -389,8 +394,8 @@
    ]
   },
   "LAC": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Bradley Beal",
@@ -399,12 +404,12 @@
     },
     {
      "name": "Cam Christie",
-     "status": "Questionable",
+     "status": "Out",
      "reason": "G League - Two-Way"
     },
     {
      "name": "Nick Martinelli",
-     "status": "Questionable",
+     "status": "Out",
      "reason": "G League - Two-Way"
     },
     {
@@ -413,15 +418,15 @@
      "reason": "Injury/Illness - Left Rotator Cuff Surgery"
     },
     {
-     "name": "Jalen Pickett",
+     "name": "Yanic Konan Niederhauser",
      "status": "Questionable",
-     "reason": "G League - Two-Way"
+     "reason": "Injury/Illness - Right Toe Soreness"
     }
    ]
   },
   "LAL": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Quentin Grimes",
@@ -429,15 +434,15 @@
      "reason": "Injury/Illness - Right Finger Splint"
     },
     {
-     "name": "Austin Reaves",
-     "status": "Available",
-     "reason": "Injury/Illness - Left Heel Contusion/Bone Bruise"
+     "name": "Bronny James",
+     "status": "Out",
+     "reason": "G League - On Assignment"
     }
    ]
   },
   "MEM": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Cameron Boozer",
@@ -446,7 +451,7 @@
     },
     {
      "name": "Zach Edey",
-     "status": "Questionable",
+     "status": "Doubtful",
      "reason": "Injury/Illness - Left Ankle Soreness"
     },
     {
@@ -482,8 +487,8 @@
    ]
   },
   "MIA": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Giannis Antetokounmpo",
@@ -494,6 +499,11 @@
      "name": "Tre Donaldson",
      "status": "Out",
      "reason": "G League - Two-Way"
+    },
+    {
+     "name": "Simone Fontecchio",
+     "status": "Available",
+     "reason": "Injury/Illness - Bilateral Foot Soreness"
     },
     {
      "name": "Vladislav Goldin",
@@ -508,34 +518,39 @@
    ]
   },
   "MIL": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-28 05:30 PM ET",
+   "game_date": "2026-11-28",
    "players": [
+    {
+     "name": "Tyler Herro",
+     "status": "Out",
+     "reason": "Injury/Illness - Right Foot Inflammation/Soreness"
+    },
     {
      "name": "Kasparas Jakucionis",
      "status": "Out",
      "reason": "Injury/Illness - Left Ankle Tenosynovitis"
     },
     {
-     "name": "Kam Jones",
+     "name": "Jaime Jaquez Jr.",
      "status": "Out",
-     "reason": "G League - Two-Way"
+     "reason": "Injury/Illness - Right Ankle"
+    },
+    {
+     "name": "Kyle Kuzma",
+     "status": "Out",
+     "reason": "Injury/Illness - Left Foot Inflammation/Soreness"
     },
     {
      "name": "Bogoljub Markovic",
      "status": "Out",
      "reason": "G League - On Assignment"
-    },
-    {
-     "name": "Cormac Ryan",
-     "status": "Out",
-     "reason": "G League - Two-Way"
     }
    ]
   },
   "MIN": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "LaMelo Ball",
@@ -563,6 +578,11 @@
      "reason": "Injury/Illness - Right Knee Arthroscopy"
     },
     {
+     "name": "Rudy Gobert",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Right Foot Inflammation/Soreness"
+    },
+    {
      "name": "Rocco Zikarsky",
      "status": "Out",
      "reason": "G League - Two-Way"
@@ -570,8 +590,8 @@
    ]
   },
   "NOP": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Malik Dia",
@@ -580,7 +600,7 @@
     },
     {
      "name": "Bennedict Mathurin",
-     "status": "Doubtful",
+     "status": "Questionable",
      "reason": "Injury/Illness - Left Plantar Fasciitis"
     },
     {
@@ -597,47 +617,42 @@
      "name": "Julian Reese",
      "status": "Out",
      "reason": "G League - Two-Way"
-    },
-    {
-     "name": "Trendon Watford",
-     "status": "Probable",
-     "reason": "Injury/Illness - Right Ankle Sprain"
     }
    ]
   },
   "NYK": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "OG Anunoby",
-     "status": "Out",
-     "reason": "Injury/Illness - Left Calf Strain"
+     "status": "Questionable",
+     "reason": "Injury/Illness - Left Left Calf Strain"
     },
     {
      "name": "Jordan Clarkson",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "Injury/Illness - Right Plantar Fasciitis"
     },
     {
      "name": "Andre Drummond",
      "status": "Out",
-     "reason": "Injury/Illness - Concussion Protocol"
+     "reason": "Injury/Illness - Concussion"
+    },
+    {
+     "name": "Josh Hart",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Left Calf Tightness"
     },
     {
      "name": "Miles McBride",
-     "status": "Out",
-     "reason": "Injury/Illness - Left Athletic Pubalgia"
-    },
-    {
-     "name": "Karl-Anthony Towns",
      "status": "Questionable",
-     "reason": "Injury/Illness - Right Abdominal Contusion"
+     "reason": "Injury/Illness - Left Athletic Pubalgia"
     }
    ]
   },
   "OKC": {
-   "report": "2026-11-28 05:30 AM ET",
+   "report": "2026-11-28 05:30 PM ET",
    "game_date": "2026-11-28",
    "players": [
     {
@@ -678,7 +693,7 @@
    ]
   },
   "ORL": {
-   "report": "2026-11-28 05:30 AM ET",
+   "report": "2026-11-28 05:30 PM ET",
    "game_date": "2026-11-28",
    "players": [
     {
@@ -688,7 +703,7 @@
     },
     {
      "name": "Anthony Black",
-     "status": "Questionable",
+     "status": "Out",
      "reason": "Injury/Illness - Back soreness"
     },
     {
@@ -719,34 +734,49 @@
    ]
   },
   "PHI": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-28 05:30 PM ET",
+   "game_date": "2026-11-28",
    "players": [
+    {
+     "name": "Dominick Barlow",
+     "status": "Out",
+     "reason": "Injury/Illness - Low Back Injury Management"
+    },
     {
      "name": "Jaylen Brown",
      "status": "Out",
      "reason": "Injury/Illness - Left Hamstring Injury Management"
     },
     {
-     "name": "Joel Embiid",
+     "name": "Kentavious Caldwell-Pope",
      "status": "Questionable",
-     "reason": "Injury/Illness - Illness"
+     "reason": "Injury/Illness - Left Hand Sprain"
+    },
+    {
+     "name": "Joel Embiid",
+     "status": "Out",
+     "reason": "Injury/Illness - Right Foot Plantar Fascia Injury Management"
     },
     {
      "name": "Ariel Hukporti",
      "status": "Out",
-     "reason": "Injury/Illness - Right Achilles Tendon"
+     "reason": "Injury/Illness - Right Achilles Tendon Rupture/Tear"
+    },
+    {
+     "name": "LeBron James",
+     "status": "Out",
+     "reason": "Injury/Illness - Low Back/Sciatica Management"
     },
     {
      "name": "Dean Wade",
-     "status": "Questionable",
+     "status": "Out",
      "reason": "Injury/Illness - Left Hamstring Injury Management"
     }
    ]
   },
   "PHX": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Mark Williams",
@@ -756,8 +786,8 @@
    ]
   },
   "POR": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Vit Krejci",
@@ -771,7 +801,7 @@
     },
     {
      "name": "Ja Morant",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "Injury/Illness - Left Hamstring Strain"
     },
     {
@@ -781,7 +811,7 @@
     },
     {
      "name": "Hansen Yang",
-     "status": "Questionable",
+     "status": "Out",
      "reason": "Injury/Illness - Left Ankle Sprain"
     },
     {
@@ -792,16 +822,21 @@
    ]
   },
   "SAC": {
-   "report": "2026-11-25 05:30 PM ET",
-   "game_date": "2026-11-25",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Zach LaVine",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "Injury/Illness - Right Knee Soreness"
     },
     {
      "name": "Jonathan Mogbo",
+     "status": "Out",
+     "reason": "G League - Two-Way"
+    },
+    {
+     "name": "Sean Pedulla",
      "status": "Out",
      "reason": "G League - Two-Way"
     },
@@ -818,28 +853,18 @@
    ]
   },
   "SAS": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
-    {
-     "name": "Maliq Brown",
-     "status": "Out",
-     "reason": "G League - Two-Way"
-    },
-    {
-     "name": "De'Aaron Fox",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Right Shin Contusion"
-    },
-    {
-     "name": "Dylan Harper",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Left Hip External Rotator Strain"
-    },
     {
      "name": "Tobias Harris",
      "status": "Out",
      "reason": "Injury/Illness - Left Calf Strain"
+    },
+    {
+     "name": "Keldon Johnson",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Left Knee Soreness"
     },
     {
      "name": "Jayden Quaintance",
@@ -849,8 +874,8 @@
    ]
   },
   "TOR": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "RJ Barrett",
@@ -865,12 +890,7 @@
     {
      "name": "Kawhi Leonard",
      "status": "Out",
-     "reason": "Injury/Illness - Left Knee Injury Management"
-    },
-    {
-     "name": "Alijah Martin",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Left Knee Soreness"
+     "reason": "Injury/Illness - Left Knee Injury"
     },
     {
      "name": "Kevin McCullar Jr.",
@@ -878,15 +898,25 @@
      "reason": "G League - Two-Way"
     },
     {
-     "name": "Malachi Smith",
-     "status": "Out",
-     "reason": "G League - Two-Way"
+     "name": "Collin Murray-Boyles",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Left Knee Contusion/Bone Bruise"
+    },
+    {
+     "name": "Immanuel Quickley",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Right Foot Inflammation/Soreness"
+    },
+    {
+     "name": "Ja'Kobe Walter",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Right Quadriceps Contusion"
     }
    ]
   },
   "UTA": {
-   "report": "2026-11-27 05:30 PM ET",
-   "game_date": "2026-11-27",
+   "report": "2026-11-29 05:30 AM ET",
+   "game_date": "2026-11-29",
    "players": [
     {
      "name": "Jonas Aidoo",
@@ -904,11 +934,6 @@
      "reason": "G League - Two-Way"
     },
     {
-     "name": "Jaxson Hayes",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Left Knee Strain"
-    },
-    {
      "name": "Harrison Ingram",
      "status": "Out",
      "reason": "G League - Two-Way"
@@ -924,14 +949,14 @@
      "reason": "Injury/Illness - Right Hand Fracture"
     },
     {
-     "name": "Jusuf Nurkic",
+     "name": "Svi Mykhailiuk",
      "status": "Questionable",
-     "reason": "Injury/Illness - Right 2nd Plantar Plate Tear"
+     "reason": "Injury/Illness - Left Calf Strain"
     }
    ]
   },
   "WAS": {
-   "report": "2026-11-28 05:30 AM ET",
+   "report": "2026-11-28 05:30 PM ET",
    "game_date": "2026-11-28",
    "players": [
     {
@@ -943,6 +968,11 @@
      "name": "Justin Champagnie",
      "status": "Out",
      "reason": "Injury/Illness - Right Foot Surgery"
+    },
+    {
+     "name": "Anthony Davis",
+     "status": "Out",
+     "reason": "Injury/Illness - Illness"
     },
     {
      "name": "Felix Okpara",
