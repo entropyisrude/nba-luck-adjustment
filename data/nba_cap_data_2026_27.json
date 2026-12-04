@@ -7485,17 +7485,17 @@
           "rights": null
         },
         {
-          "player": "Dejounte Murray",
+          "player": "Jalen Green",
           "category": "active_roster",
-          "position": "PG",
-          "age": 30,
-          "contract_type": "VET-EXT",
-          "cap_hit": 32785071,
-          "base_salary": 28767536,
+          "position": "SG",
+          "age": 24,
+          "contract_type": "RK-EXT",
+          "cap_hit": 36251166,
+          "base_salary": 36000000,
           "likely_incentives": null,
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
-          "guaranteed": 28767536,
+          "guaranteed": 36000000,
           "qualifying_offer": null,
           "rights": null
         },
@@ -9453,17 +9453,17 @@
           "rights": null
         },
         {
-          "player": "Jalen Green",
+          "player": "Dejounte Murray",
           "category": "active_roster",
-          "position": "SG",
-          "age": 24,
-          "contract_type": "RK-EXT",
-          "cap_hit": 36251166,
-          "base_salary": 36000000,
+          "position": "PG",
+          "age": 30,
+          "contract_type": "VET-EXT",
+          "cap_hit": 32785071,
+          "base_salary": 28767536,
           "likely_incentives": null,
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
-          "guaranteed": 36000000,
+          "guaranteed": 28767536,
           "qualifying_offer": null,
           "rights": null
         },
@@ -10373,21 +10373,6 @@
           "rights": null
         },
         {
-          "player": "Gabe Vincent",
-          "category": "active_roster",
-          "position": "PG",
-          "age": 30.0,
-          "contract_type": "FA",
-          "cap_hit": 21850000,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
-          "qualifying_offer": null,
-          "rights": "Bird"
-        },
-        {
           "player": "Darius Acuff Jr.",
           "category": "active_roster",
           "position": "PG",
@@ -10431,6 +10416,21 @@
           "guaranteed": 5477000,
           "qualifying_offer": null,
           "rights": null
+        },
+        {
+          "player": "Gabe Vincent",
+          "category": "active_roster",
+          "position": "PG",
+          "age": 30.0,
+          "contract_type": "FA",
+          "cap_hit": 21850000,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
+          "qualifying_offer": null,
+          "rights": "Bird"
         },
         {
           "player": "Domantas Sabonis",
@@ -12435,6 +12435,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-03T10:45:09.341910+00:00",
+  "roster_synced_at": "2026-12-04T10:44:02.964482+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }

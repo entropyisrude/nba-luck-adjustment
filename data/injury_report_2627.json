@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03 10:45",
+ "generated": "2026-12-04 10:44",
  "teams": {
   "ATL": {
-   "report": "2026-12-02 05:30 PM ET",
-   "game_date": "2026-12-02",
+   "report": "2026-12-04 05:30 AM ET",
+   "game_date": "2026-12-04",
    "players": [
     {
      "name": "Rafael Castro",
@@ -14,11 +14,6 @@
      "name": "Mouhamed Gueye",
      "status": "Out",
      "reason": "Injury/Illness - Left Foot Fracture"
-    },
-    {
-     "name": "Jock Landale",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Right Great Toe Sprain"
     },
     {
      "name": "CJ McCollum",
@@ -121,7 +116,7 @@
    ]
   },
   "CHI": {
-   "report": "2026-12-03 05:30 AM ET",
+   "report": "2026-12-03 05:30 PM ET",
    "game_date": "2026-12-03",
    "players": [
     {
@@ -131,8 +126,8 @@
     },
     {
      "name": "Leonard Miller",
-     "status": "Probable",
-     "reason": "Injury/Illness - Right Hamstring Tightness/Soreness"
+     "status": "Available",
+     "reason": "-"
     },
     {
      "name": "Norman Powell",
@@ -152,7 +147,7 @@
    ]
   },
   "CLE": {
-   "report": "2026-12-03 05:30 AM ET",
+   "report": "2026-12-03 05:30 PM ET",
    "game_date": "2026-12-03",
    "players": [
     {
@@ -183,8 +178,8 @@
    ]
   },
   "DAL": {
-   "report": "2026-12-02 05:30 PM ET",
-   "game_date": "2026-12-02",
+   "report": "2026-12-04 05:30 AM ET",
+   "game_date": "2026-12-04",
    "players": [
     {
      "name": "Tarik Biberovic",
@@ -198,7 +193,7 @@
     },
     {
      "name": "Tobi Lawal",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "Injury/Illness - Right Groin Strain"
     },
     {
@@ -213,7 +208,7 @@
     },
     {
      "name": "Marcus Sasser",
-     "status": "Out",
+     "status": "Doubtful",
      "reason": "Injury/Illness - Left Tibialis Posterior Tendinopathy"
     }
    ]
@@ -477,7 +472,7 @@
    ]
   },
   "MIA": {
-   "report": "2026-12-03 05:30 AM ET",
+   "report": "2026-12-03 05:30 PM ET",
    "game_date": "2026-12-03",
    "players": [
     {
@@ -679,33 +674,18 @@
    ]
   },
   "PHI": {
-   "report": "2026-12-02 05:30 PM ET",
-   "game_date": "2026-12-02",
+   "report": "2026-12-04 05:30 AM ET",
+   "game_date": "2026-12-04",
    "players": [
-    {
-     "name": "Dominick Barlow",
-     "status": "Out",
-     "reason": "Injury/Illness - Low Back Injury Management"
-    },
     {
      "name": "Jaylen Brown",
      "status": "Out",
      "reason": "Injury/Illness - Left Hamstring Injury Management"
     },
     {
-     "name": "Joel Embiid",
-     "status": "Out",
-     "reason": "Injury/Illness - Right Foot Plantar Fascia Injury Management"
-    },
-    {
      "name": "Ariel Hukporti",
      "status": "Out",
      "reason": "Injury/Illness - Right Achilles Tendon Rupture/Tear"
-    },
-    {
-     "name": "LeBron James",
-     "status": "Out",
-     "reason": "Injury/Illness - Low Back/Sciatica Management"
     },
     {
      "name": "Dean Wade",
@@ -731,7 +711,7 @@
    ]
   },
   "POR": {
-   "report": "2026-12-03 05:30 AM ET",
+   "report": "2026-12-03 05:30 PM ET",
    "game_date": "2026-12-03",
    "players": [
     {
@@ -751,7 +731,7 @@
     },
     {
      "name": "Robert Williams III",
-     "status": "Questionable",
+     "status": "Out",
      "reason": "Injury/Illness - Gastrointestinal Illness"
     },
     {
@@ -761,7 +741,7 @@
     },
     {
      "name": "Chris Youngblood",
-     "status": "Questionable",
+     "status": "Available",
      "reason": "Injury/Illness - Right Heel Contusion/Bone Bruise"
     }
    ]
@@ -798,19 +778,9 @@
    ]
   },
   "SAS": {
-   "report": "2026-12-02 05:30 PM ET",
-   "game_date": "2026-12-02",
+   "report": "2026-12-04 05:30 AM ET",
+   "game_date": "2026-12-04",
    "players": [
-    {
-     "name": "Stephon Castle",
-     "status": "Out",
-     "reason": "Injury/Illness - Right Hip Injury Management"
-    },
-    {
-     "name": "Julian Champagnie",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Left Hamstring Tightness"
-    },
     {
      "name": "Tobias Harris",
      "status": "Out",
@@ -855,7 +825,7 @@
    ]
   },
   "UTA": {
-   "report": "2026-12-03 05:30 AM ET",
+   "report": "2026-12-03 05:30 PM ET",
    "game_date": "2026-12-03",
    "players": [
     {
@@ -896,7 +866,7 @@
    ]
   },
   "WAS": {
-   "report": "2026-12-03 05:30 AM ET",
+   "report": "2026-12-03 05:30 PM ET",
    "game_date": "2026-12-03",
    "players": [
     {
