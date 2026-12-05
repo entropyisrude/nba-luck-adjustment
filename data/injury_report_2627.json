@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04 10:44",
+ "generated": "2026-12-05 10:42",
  "teams": {
   "ATL": {
-   "report": "2026-12-04 05:30 AM ET",
+   "report": "2026-12-04 05:30 PM ET",
    "game_date": "2026-12-04",
    "players": [
     {
@@ -178,7 +178,7 @@
    ]
   },
   "DAL": {
-   "report": "2026-12-04 05:30 AM ET",
+   "report": "2026-12-04 05:30 PM ET",
    "game_date": "2026-12-04",
    "players": [
     {
@@ -245,8 +245,8 @@
    ]
   },
   "DET": {
-   "report": "2026-12-02 05:30 PM ET",
-   "game_date": "2026-12-02",
+   "report": "2026-12-05 05:30 AM ET",
+   "game_date": "2026-12-05",
    "players": [
     {
      "name": "Cade Cunningham",
@@ -256,12 +256,7 @@
     {
      "name": "Jalen Duren",
      "status": "Out",
-     "reason": "Injury/Illness - Right Hamstring Strain"
-    },
-    {
-     "name": "Kevin Huerter",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Left Calf Contusion"
+     "reason": "Injury/Illness - Right Hamstring Strain, Left Ankle Sprain"
     },
     {
      "name": "Isaac Jones",
@@ -270,7 +265,7 @@
     },
     {
      "name": "Ebuka Okorie",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "Injury/Illness - Left Oblique Strain"
     },
     {
@@ -282,11 +277,6 @@
      "name": "Taurean Prince",
      "status": "Out",
      "reason": "Injury/Illness - Right Knee Arthroscopy"
-    },
-    {
-     "name": "Paul Reed",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Right Wrist Sprain"
     }
    ]
   },
@@ -436,8 +426,8 @@
    ]
   },
   "MEM": {
-   "report": "2026-12-02 05:30 PM ET",
-   "game_date": "2026-12-02",
+   "report": "2026-12-05 05:30 AM ET",
+   "game_date": "2026-12-05",
    "players": [
     {
      "name": "Cameron Boozer",
@@ -674,7 +664,7 @@
    ]
   },
   "PHI": {
-   "report": "2026-12-04 05:30 AM ET",
+   "report": "2026-12-04 05:30 PM ET",
    "game_date": "2026-12-04",
    "players": [
     {
@@ -711,9 +701,14 @@
    ]
   },
   "POR": {
-   "report": "2026-12-03 05:30 PM ET",
-   "game_date": "2026-12-03",
+   "report": "2026-12-05 05:30 AM ET",
+   "game_date": "2026-12-05",
    "players": [
+    {
+     "name": "Jrue Holiday",
+     "status": "Questionable",
+     "reason": "Injury/Illness - Left Shoulder Inflammation/Soreness"
+    },
     {
      "name": "Vit Krejci",
      "status": "Out",
@@ -731,18 +726,13 @@
     },
     {
      "name": "Robert Williams III",
-     "status": "Out",
+     "status": "Questionable",
      "reason": "Injury/Illness - Gastrointestinal Illness"
     },
     {
      "name": "Hansen Yang",
      "status": "Out",
      "reason": "Injury/Illness - Left Ankle Sprain"
-    },
-    {
-     "name": "Chris Youngblood",
-     "status": "Available",
-     "reason": "Injury/Illness - Right Heel Contusion/Bone Bruise"
     }
    ]
   },
@@ -778,7 +768,7 @@
    ]
   },
   "SAS": {
-   "report": "2026-12-04 05:30 AM ET",
+   "report": "2026-12-04 05:30 PM ET",
    "game_date": "2026-12-04",
    "players": [
     {
