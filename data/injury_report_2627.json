@@ -1,10 +1,15 @@
 {
- "generated": "2026-12-08 01:04",
+ "generated": "2026-12-09 00:24",
  "teams": {
   "ATL": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-08 07:15 PM ET",
    "game_date": "2026-12-08",
    "players": [
+    {
+     "name": "Rafael Castro",
+     "status": "Out",
+     "reason": "Coach's Decision"
+    },
     {
      "name": "Luguentz Dort",
      "status": "Out",
@@ -33,7 +38,7 @@
    ]
   },
   "BKN": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-07 05:30 PM ET",
    "game_date": "2026-12-07",
    "players": [
     {
@@ -74,7 +79,7 @@
    ]
   },
   "CHA": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-07 05:30 PM ET",
    "game_date": "2026-12-07",
    "players": [
     {
@@ -109,13 +114,13 @@
     },
     {
      "name": "Coby White",
-     "status": "Available",
+     "status": "Questionable",
      "reason": "Injury/Illness - Low Back Soreness"
     }
    ]
   },
   "CHI": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-07 05:30 PM ET",
    "game_date": "2026-12-07",
    "players": [
     {
@@ -124,19 +129,14 @@
      "reason": "G League - Two-Way"
     },
     {
-     "name": "Josh Giddey",
-     "status": "Out",
-     "reason": "Injury/Illness - Right Hamstring Tightness/Soreness"
-    },
-    {
      "name": "Norman Powell",
      "status": "Out",
      "reason": "Injury/Illness - Right Hamstring Strain"
     },
     {
      "name": "Jaylin Sellers",
-     "status": "Available",
-     "reason": "-"
+     "status": "Out",
+     "reason": "G League - Two-Way"
     },
     {
      "name": "Caleb Wilson",
@@ -275,7 +275,7 @@
    ]
   },
   "GSW": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-07 05:30 PM ET",
    "game_date": "2026-12-07",
    "players": [
     {
@@ -285,7 +285,7 @@
     },
     {
      "name": "Stephen Curry",
-     "status": "Available",
+     "status": "Questionable",
      "reason": "Injury/Illness - Right Oblique Tear"
     },
     {
@@ -332,7 +332,7 @@
    ]
   },
   "IND": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-07 05:30 PM ET",
    "game_date": "2026-12-07",
    "players": [
     {
@@ -405,13 +405,13 @@
    ]
   },
   "MEM": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-08 07:15 PM ET",
    "game_date": "2026-12-08",
    "players": [
     {
      "name": "Cameron Boozer",
      "status": "Out",
-     "reason": "Injury/Illness - Right Medial Ankle"
+     "reason": "Injury/Illness - Right Medial Ankle Sprain"
     },
     {
      "name": "Cedric Coward",
@@ -430,8 +430,8 @@
     },
     {
      "name": "Ty Jerome",
-     "status": "Questionable",
-     "reason": "Injury/Illness - Right Hamstring Soreness"
+     "status": "Out",
+     "reason": "Injury/Illness - Right Hamstring Strain"
     },
     {
      "name": "Karim Lopez",
@@ -451,12 +451,12 @@
    ]
   },
   "MIA": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-07 05:30 PM ET",
    "game_date": "2026-12-07",
    "players": [
     {
      "name": "Giannis Antetokounmpo",
-     "status": "Out",
+     "status": "Doubtful",
      "reason": "Injury/Illness - Left Toe Soreness"
     },
     {
@@ -539,7 +539,7 @@
    ]
   },
   "NOP": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-07 05:30 PM ET",
    "game_date": "2026-12-07",
    "players": [
     {
@@ -792,13 +792,18 @@
    ]
   },
   "SAS": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-08 07:15 PM ET",
    "game_date": "2026-12-08",
    "players": [
     {
      "name": "Tobias Harris",
      "status": "Out",
      "reason": "Injury/Illness - Left Calf Strain"
+    },
+    {
+     "name": "Luke Kornet",
+     "status": "Out",
+     "reason": "Personal Reasons"
     },
     {
      "name": "Jayden Quaintance",
@@ -808,12 +813,12 @@
    ]
   },
   "TOR": {
-   "report": "2026-12-07 08:00 PM ET",
+   "report": "2026-12-07 05:30 PM ET",
    "game_date": "2026-12-07",
    "players": [
     {
      "name": "RJ Barrett",
-     "status": "Out",
+     "status": "Doubtful",
      "reason": "Return to Competition Reconditioning"
     },
     {

@@ -12098,6 +12098,21 @@
           "rights": null
         },
         {
+          "player": "John Ukomadu",
+          "category": "active_roster",
+          "position": "SF",
+          "age": 25,
+          "contract_type": "NBA.com roster",
+          "cap_hit": null,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Alex Sarr",
           "category": "active_roster",
           "position": "PF",
@@ -12139,21 +12154,6 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 58456566,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "Reece Beekman",
-          "category": "active_roster",
-          "position": "SG",
-          "age": 25,
-          "contract_type": "NBA.com roster",
-          "cap_hit": null,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
           "qualifying_offer": null,
           "rights": null
         },
@@ -12405,6 +12405,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-08T01:04:04.941779+00:00",
+  "roster_synced_at": "2026-12-09T00:23:57.529347+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
