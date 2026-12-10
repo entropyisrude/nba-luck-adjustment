@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "generated_at": "2026-12-09T00:24:48.504538+00:00",
+ "generated_at": "2026-12-10T00:23:30.779338+00:00",
  "source": "team-projections.html computeTeamsAvg() (NERD + DARKO average, depth-chart minutes, all healthy)",
  "replacement": {
   "o": -1,
@@ -8,2291 +8,2291 @@
  },
  "teams": {
   "ATL": {
-   "off": -2.443,
-   "def": 0.365,
-   "net": -2.072,
+   "off": -2.488,
+   "def": 0.377,
+   "net": -2.111,
    "rotation": [
     {
      "name": "Jalen Johnson",
      "minutes": 29,
-     "o": -0.013,
-     "d": 0.204
+     "o": 0.014,
+     "d": 0.184
     },
     {
      "name": "Dyson Daniels",
      "minutes": 27,
-     "o": -0.138,
-     "d": 1.949
+     "o": -0.161,
+     "d": 1.959
     },
     {
      "name": "Nickeil Alexander-Walker",
      "minutes": 26,
-     "o": 0.622,
-     "d": -0.026
+     "o": 0.604,
+     "d": -0.031
     },
     {
      "name": "Onyeka Okongwu",
      "minutes": 25,
-     "o": -0.223,
-     "d": 1.084
+     "o": -0.231,
+     "d": 1.094
     },
     {
      "name": "C.J. McCollum",
      "minutes": 23,
-     "o": 0.622,
-     "d": -0.761
+     "o": 0.659,
+     "d": -0.766
     },
     {
      "name": "Luguentz Dort",
      "minutes": 22,
-     "o": -1.008,
-     "d": -0.271
+     "o": -0.991,
+     "d": -0.296
     },
     {
      "name": "Aaron Wiggins",
      "minutes": 17,
-     "o": 0.067,
-     "d": -0.331
+     "o": 0.004,
+     "d": -0.281
     },
     {
      "name": "Jock Landale",
      "minutes": 16,
-     "o": -0.443,
+     "o": -0.456,
      "d": -0.446
     },
     {
      "name": "Kingston Flemings",
      "minutes": 15,
-     "o": -2.376,
-     "d": -1.01
+     "o": -2.404,
+     "d": -0.94
     },
     {
      "name": "RayJ Dennis",
      "minutes": 8,
-     "o": -1.588,
-     "d": -0.416
+     "o": -1.636,
+     "d": -0.421
     },
     {
      "name": "Rafael Castro",
      "minutes": 7,
-     "o": -3.246,
+     "o": -3.244,
      "d": -0.19
     },
     {
      "name": "Henri Veesaar",
      "minutes": 7,
-     "o": -3.236,
+     "o": -3.204,
      "d": -0.45
     },
     {
      "name": "Asa Newell",
      "minutes": 6,
-     "o": -0.748,
-     "d": -0.286
+     "o": -0.741,
+     "d": -0.291
     },
     {
      "name": "Corey Kispert",
      "minutes": 4,
-     "o": -0.023,
-     "d": -1.381
+     "o": -0.046,
+     "d": -1.301
     },
     {
      "name": "Dorian Finney-Smith",
      "minutes": 4,
-     "o": -2.093,
-     "d": 0.509
+     "o": -2.081,
+     "d": 0.499
     },
     {
      "name": "Zuby Ejiofor",
      "minutes": 4,
-     "o": -1.546,
-     "d": -0.04
+     "o": -1.794,
+     "d": -0.18
     }
    ]
   },
   "BOS": {
-   "off": 2.934,
-   "def": 2.314,
-   "net": 5.246,
+   "off": 2.9,
+   "def": 2.474,
+   "net": 5.37,
    "rotation": [
     {
      "name": "Derrick White",
      "minutes": 28,
-     "o": 0.732,
-     "d": 1.369
+     "o": 0.774,
+     "d": 1.409
     },
     {
      "name": "Jayson Tatum",
      "minutes": 28,
-     "o": 4.032,
-     "d": 0.274
+     "o": 3.994,
+     "d": 0.284
     },
     {
      "name": "Payton Pritchard",
      "minutes": 26,
-     "o": 2.127,
-     "d": -0.876
+     "o": 2.109,
+     "d": -0.796
     },
     {
      "name": "Paul George",
      "minutes": 25,
-     "o": 0.417,
+     "o": 0.384,
      "d": 1.169
     },
     {
      "name": "Sam Hauser",
      "minutes": 19,
-     "o": 0.967,
-     "d": -0.121
+     "o": 0.929,
+     "d": -0.096
     },
     {
      "name": "Neemias Queta",
      "minutes": 17,
-     "o": -0.253,
-     "d": 2.079
+     "o": -0.251,
+     "d": 2.049
     },
     {
      "name": "Mitchell Robinson",
      "minutes": 17,
-     "o": 0.077,
-     "d": 0.934
+     "o": 0.124,
+     "d": 1.074
     },
     {
      "name": "Devin Carter",
      "minutes": 16,
-     "o": -0.553,
-     "d": -0.516
+     "o": -0.551,
+     "d": -0.491
     },
     {
      "name": "Baylor Scheierman",
      "minutes": 16,
-     "o": -0.933,
-     "d": 0.339
+     "o": -0.916,
+     "d": 0.369
     },
     {
      "name": "Hugo Gonzalez",
      "minutes": 13,
-     "o": -1.083,
-     "d": 1.519
+     "o": -1.076,
+     "d": 1.554
     },
     {
      "name": "Jordan Walsh",
      "minutes": 11,
-     "o": -0.653,
-     "d": -0.211
+     "o": -0.736,
+     "d": -0.126
     },
     {
      "name": "Dillon Mitchell",
      "minutes": 7,
-     "o": -2.186,
+     "o": -2.184,
      "d": -0.47
     },
     {
      "name": "Luka Garza",
      "minutes": 7,
-     "o": 1.407,
-     "d": -0.216
+     "o": 1.409,
+     "d": -0.261
     },
     {
      "name": "Amari Williams",
      "minutes": 6,
-     "o": -3.458,
-     "d": 0.239
+     "o": -3.456,
+     "d": 0.234
     },
     {
      "name": "Mike Conley",
      "minutes": 4,
-     "o": -1.343,
+     "o": -1.341,
      "d": 0.349
     }
    ]
   },
   "BKN": {
-   "off": -4.142,
-   "def": -2.055,
-   "net": -6.199,
+   "off": -4.134,
+   "def": -2.057,
+   "net": -6.192,
    "rotation": [
     {
      "name": "Julius Randle",
      "minutes": 27,
-     "o": 0.362,
+     "o": 0.364,
      "d": -1.191
     },
     {
      "name": "Michael Porter Jr.",
      "minutes": 26,
-     "o": 2.097,
+     "o": 2.099,
      "d": -1.101
     },
     {
      "name": "Egor Demin",
      "minutes": 21,
-     "o": -0.878,
+     "o": -0.876,
      "d": 0.144
     },
     {
      "name": "Mikel Brown Jr.",
      "minutes": 21,
-     "o": -1.296,
+     "o": -1.294,
      "d": -1.16
     },
     {
      "name": "Noah Clowney",
      "minutes": 21,
-     "o": -1.128,
+     "o": -1.126,
      "d": -0.226
     },
     {
      "name": "Day'Ron Sharpe",
      "minutes": 18,
-     "o": 0.257,
+     "o": 0.259,
      "d": 1.374
     },
     {
      "name": "Nolan Traore",
      "minutes": 15,
-     "o": -2.228,
+     "o": -2.226,
      "d": -0.926
     },
     {
      "name": "Ben Saraf",
      "minutes": 15,
-     "o": -2.783,
+     "o": -2.781,
      "d": -0.606
     },
     {
      "name": "Chaney Johnson",
      "minutes": 14,
-     "o": -1.328,
+     "o": -1.326,
      "d": -0.156
     },
     {
      "name": "Grant Nelson",
      "minutes": 13,
-     "o": -1.848,
+     "o": -1.846,
      "d": 0.174
     },
     {
      "name": "Drake Powell",
      "minutes": 12,
-     "o": -2.983,
+     "o": -2.981,
      "d": -1.501
     },
     {
      "name": "Danny Wolf",
      "minutes": 9,
-     "o": -1.678,
+     "o": -1.676,
      "d": 0.784
     },
     {
      "name": "Moritz Wagner",
      "minutes": 9,
-     "o": -0.918,
+     "o": -0.916,
      "d": -0.401
     },
     {
      "name": "Keon Ellis",
      "minutes": 8,
-     "o": -0.768,
+     "o": -0.766,
      "d": 0.684
     },
     {
      "name": "Tyler Bilodeau",
      "minutes": 7,
-     "o": -2.376,
+     "o": -2.374,
      "d": -0.43
     },
     {
      "name": "Josh Minott",
      "minutes": 4,
-     "o": -0.408,
+     "o": -0.406,
      "d": 0.354
     }
    ]
   },
   "CHA": {
-   "off": -0.801,
-   "def": -0.566,
-   "net": -1.369,
+   "off": -0.793,
+   "def": -0.568,
+   "net": -1.362,
    "rotation": [
     {
      "name": "Kon Knueppel",
      "minutes": 26,
-     "o": 1.947,
+     "o": 1.949,
      "d": -0.216
     },
     {
      "name": "Brandon Miller",
      "minutes": 26,
-     "o": 0.987,
+     "o": 0.989,
      "d": -0.051
     },
     {
      "name": "Dennis Schr\u00f6der",
      "minutes": 24,
-     "o": -1.873,
+     "o": -1.871,
      "d": -1.126
     },
     {
      "name": "Coby White",
      "minutes": 23,
-     "o": 1.722,
+     "o": 1.724,
      "d": -1.251
     },
     {
      "name": "Naz Reid",
      "minutes": 23,
-     "o": -0.838,
+     "o": -0.836,
      "d": 0.789
     },
     {
      "name": "Moussa Diabate",
      "minutes": 21,
-     "o": 0.487,
+     "o": 0.489,
      "d": 0.974
     },
     {
      "name": "Grayson Allen",
      "minutes": 19,
-     "o": 0.422,
+     "o": 0.424,
      "d": -0.711
     },
     {
      "name": "Royce O'Neale",
      "minutes": 16,
-     "o": -2.243,
+     "o": -2.241,
      "d": -0.081
     },
     {
      "name": "Ryan Kalkbrenner",
      "minutes": 16,
-     "o": -0.463,
+     "o": -0.461,
      "d": 1.404
     },
     {
      "name": "Sion James",
      "minutes": 12,
-     "o": -2.323,
+     "o": -2.321,
      "d": 0.314
     },
     {
      "name": "Grant Williams",
      "minutes": 9,
-     "o": -0.133,
+     "o": -0.131,
      "d": 0.364
     },
     {
      "name": "PJ Hall",
      "minutes": 9,
-     "o": -1.568,
+     "o": -1.566,
      "d": -0.176
     },
     {
      "name": "Liam McNeeley",
      "minutes": 7,
-     "o": -1.528,
+     "o": -1.526,
      "d": -0.996
     },
     {
      "name": "Christian Anderson",
      "minutes": 6,
-     "o": -1.416,
+     "o": -1.414,
      "d": -1.04
     },
     {
      "name": "Hannes Steinbach",
      "minutes": 3,
-     "o": -1.876,
+     "o": -1.874,
      "d": -0.01
     }
    ]
   },
   "CHI": {
-   "off": -3.153,
-   "def": -2.035,
-   "net": -5.179,
+   "off": -3.144,
+   "def": -2.037,
+   "net": -5.171,
    "rotation": [
     {
      "name": "Josh Giddey",
      "minutes": 28,
-     "o": 0.502,
+     "o": 0.504,
      "d": -0.516
     },
     {
      "name": "Matas Buzelis",
      "minutes": 25,
-     "o": -0.613,
+     "o": -0.611,
      "d": -0.716
     },
     {
      "name": "Nicolas Claxton",
      "minutes": 25,
-     "o": -2.403,
+     "o": -2.401,
      "d": 0.314
     },
     {
      "name": "Norman Powell",
      "minutes": 24,
-     "o": 0.377,
+     "o": 0.379,
      "d": -0.761
     },
     {
      "name": "Caleb Wilson",
      "minutes": 24,
-     "o": 0.124,
+     "o": 0.126,
      "d": 0.11
     },
     {
      "name": "Noa Essengue",
      "minutes": 18,
-     "o": -1.926,
+     "o": -1.924,
      "d": 0.01
     },
     {
      "name": "Buddy Hield",
      "minutes": 17,
-     "o": -0.638,
+     "o": -0.636,
      "d": -0.921
     },
     {
      "name": "Leonard Miller",
      "minutes": 13,
-     "o": 0.052,
+     "o": 0.054,
      "d": -0.786
     },
     {
      "name": "Jalen Smith",
      "minutes": 13,
-     "o": 0.872,
+     "o": 0.874,
      "d": 0.419
     },
     {
      "name": "Jordan Hawkins",
      "minutes": 12,
-     "o": -1.063,
+     "o": -1.061,
      "d": -1.946
     },
     {
      "name": "Tre Jones",
      "minutes": 9,
-     "o": 0.487,
+     "o": 0.489,
      "d": -0.476
     },
     {
      "name": "Isaac Okoro",
      "minutes": 8,
-     "o": -0.808,
+     "o": -0.806,
      "d": -1.181
     },
     {
      "name": "Tobe Awaka",
      "minutes": 8,
-     "o": -2.426,
+     "o": -2.424,
      "d": 0.73
     },
     {
      "name": "Patrick Williams",
      "minutes": 8,
-     "o": -2.688,
+     "o": -2.686,
      "d": -0.441
     },
     {
      "name": "Dailyn Swain",
      "minutes": 4,
-     "o": -2.286,
+     "o": -2.284,
      "d": -0.56
     },
     {
      "name": "Zach Collins",
      "minutes": 4,
-     "o": -1.643,
+     "o": -1.641,
      "d": 0.649
     }
    ]
   },
   "CLE": {
-   "off": 2.821,
-   "def": -0.511,
-   "net": 2.304,
+   "off": 2.829,
+   "def": -0.513,
+   "net": 2.311,
    "rotation": [
     {
      "name": "James Harden",
      "minutes": 33,
-     "o": 2.052,
+     "o": 2.054,
      "d": -1.516
     },
     {
      "name": "Donovan Mitchell",
      "minutes": 32,
-     "o": 3.812,
+     "o": 3.814,
      "d": -0.281
     },
     {
      "name": "Evan Mobley",
      "minutes": 31,
-     "o": 0.027,
+     "o": 0.029,
      "d": 1.904
     },
     {
      "name": "Peyton Watson",
      "minutes": 29,
-     "o": -1.363,
+     "o": -1.361,
      "d": -0.411
     },
     {
      "name": "Jarrett Allen",
      "minutes": 29,
-     "o": 0.712,
+     "o": 0.714,
      "d": 1.549
     },
     {
      "name": "Sam Merrill",
      "minutes": 26,
-     "o": 0.587,
+     "o": 0.589,
      "d": -0.171
     },
     {
      "name": "Jaylon Tyson",
      "minutes": 23,
-     "o": -0.938,
+     "o": -0.936,
      "d": -1.011
     },
     {
      "name": "Tyrese Proctor",
      "minutes": 11,
-     "o": -0.583,
+     "o": -0.581,
      "d": -1.036
     },
     {
      "name": "Thomas Bryant",
      "minutes": 10,
-     "o": -0.293,
+     "o": -0.291,
      "d": -0.136
     },
     {
      "name": "Zack Austin",
      "minutes": 8,
-     "o": -1.606,
+     "o": -1.604,
      "d": -0.82
     },
     {
      "name": "Mario Hezonja",
      "minutes": 8,
-     "o": -1.336,
+     "o": -1.334,
      "d": -0.95
     }
    ]
   },
   "DAL": {
-   "off": -2.887,
-   "def": -1.295,
-   "net": -4.18,
+   "off": -2.879,
+   "def": -1.297,
+   "net": -4.173,
    "rotation": [
     {
      "name": "Cooper Flagg",
      "minutes": 31,
-     "o": 0.322,
+     "o": 0.324,
      "d": 0.114
     },
     {
      "name": "Kyrie Irving",
      "minutes": 26,
-     "o": 2.717,
+     "o": 2.719,
      "d": -0.696
     },
     {
      "name": "Daniel Gafford",
      "minutes": 23,
-     "o": -0.413,
+     "o": -0.411,
      "d": 1.074
     },
     {
      "name": "PJ Washington",
      "minutes": 22,
-     "o": -1.488,
+     "o": -1.486,
      "d": 0.064
     },
     {
      "name": "Max Christie",
      "minutes": 21,
-     "o": -1.083,
+     "o": -1.081,
      "d": -0.606
     },
     {
      "name": "Naji Marshall",
      "minutes": 19,
-     "o": -0.858,
+     "o": -0.856,
      "d": -0.526
     },
     {
      "name": "Zaccharie Risacher",
      "minutes": 19,
-     "o": -1.568,
+     "o": -1.566,
      "d": -0.546
     },
     {
      "name": "Santi Aldama",
      "minutes": 17,
-     "o": 0.227,
+     "o": 0.229,
      "d": -0.446
     },
     {
      "name": "Walter Clayton Jr.",
      "minutes": 16,
-     "o": -1.093,
+     "o": -1.091,
      "d": -1.731
     },
     {
      "name": "Caleb Martin",
      "minutes": 14,
-     "o": -2.778,
+     "o": -2.776,
      "d": 0.484
     },
     {
      "name": "Morez Johnson Jr.",
      "minutes": 12,
-     "o": -2.736,
+     "o": -2.734,
      "d": -0.61
     },
     {
      "name": "Sergio de Larrea",
      "minutes": 9,
-     "o": -2.196,
+     "o": -2.194,
      "d": -1.01
     },
     {
      "name": "Dereck Lively II",
      "minutes": 6,
-     "o": -0.098,
+     "o": -0.096,
      "d": 1.574
     },
     {
      "name": "Marcus Sasser",
      "minutes": 5,
-     "o": -1.073,
+     "o": -1.071,
      "d": -0.446
     }
    ]
   },
   "DEN": {
-   "off": 5.072,
-   "def": -1.122,
-   "net": 3.954,
+   "off": 5.08,
+   "def": -1.124,
+   "net": 3.961,
    "rotation": [
     {
      "name": "Nikola Jokic",
      "minutes": 33,
-     "o": 5.177,
+     "o": 5.179,
      "d": 2.454
     },
     {
      "name": "Jamal Murray",
      "minutes": 32,
-     "o": 3.317,
+     "o": 3.319,
      "d": -1.266
     },
     {
      "name": "Cameron Johnson",
      "minutes": 30,
-     "o": 1.012,
+     "o": 1.014,
      "d": -0.276
     },
     {
      "name": "Aaron Gordon",
      "minutes": 30,
-     "o": 1.272,
+     "o": 1.274,
      "d": 0.154
     },
     {
      "name": "Christian Braun",
      "minutes": 27,
-     "o": -0.013,
+     "o": -0.011,
      "d": 0.109
     },
     {
      "name": "DeMar DeRozan",
      "minutes": 22,
-     "o": -0.543,
+     "o": -0.541,
      "d": -2.051
     },
     {
      "name": "Spencer Jones",
      "minutes": 22,
-     "o": -2.328,
+     "o": -2.326,
      "d": -0.221
     },
     {
      "name": "Tyus Jones",
      "minutes": 12,
-     "o": -1.528,
+     "o": -1.526,
      "d": -1.176
     },
     {
      "name": "Julian Strawther",
      "minutes": 12,
-     "o": -1.183,
+     "o": -1.181,
      "d": -1.001
     },
     {
      "name": "Marvin Bagley III",
      "minutes": 10,
-     "o": -0.213,
+     "o": -0.211,
      "d": -0.511
     },
     {
      "name": "Cam Whitmore",
      "minutes": 5,
-     "o": -0.613,
+     "o": -0.611,
      "d": -1.241
     },
     {
      "name": "DaRon Holmes II",
      "minutes": 5,
-     "o": -0.753,
+     "o": -0.751,
      "d": -0.656
     }
    ]
   },
   "DET": {
-   "off": 1.524,
-   "def": 2.981,
-   "net": 4.509,
+   "off": 1.532,
+   "def": 2.979,
+   "net": 4.516,
    "rotation": [
     {
      "name": "Cade Cunningham",
      "minutes": 33,
-     "o": 2.902,
+     "o": 2.904,
      "d": 0.584
     },
     {
      "name": "Ausar Thompson",
      "minutes": 29,
-     "o": -0.548,
+     "o": -0.546,
      "d": 2.194
     },
     {
      "name": "Jalen Duren",
      "minutes": 29,
-     "o": 1.372,
+     "o": 1.374,
      "d": 0.554
     },
     {
      "name": "John Collins",
      "minutes": 24,
-     "o": -0.853,
+     "o": -0.851,
      "d": 0.199
     },
     {
      "name": "Duncan Robinson",
      "minutes": 22,
-     "o": 0.847,
+     "o": 0.849,
      "d": -0.571
     },
     {
      "name": "Isaiah Joe",
      "minutes": 19,
-     "o": 1.237,
+     "o": 1.239,
      "d": -0.016
     },
     {
      "name": "Paul Reed",
      "minutes": 18,
-     "o": 0.317,
+     "o": 0.319,
      "d": 2.129
     },
     {
      "name": "Daniss Jenkins",
      "minutes": 17,
-     "o": -1.083,
+     "o": -1.081,
      "d": -0.311
     },
     {
      "name": "Kevin Huerter",
      "minutes": 17,
-     "o": -0.138,
+     "o": -0.136,
      "d": 0.124
     },
     {
      "name": "Ron Holland II",
      "minutes": 16,
-     "o": -2.073,
+     "o": -2.071,
      "d": 1.404
     },
     {
      "name": "Taurean Prince",
      "minutes": 10,
-     "o": -1.513,
+     "o": -1.511,
      "d": -1.106
     },
     {
      "name": "Javonte Green",
      "minutes": 6,
-     "o": -1.293,
+     "o": -1.291,
      "d": 1.434
     }
    ]
   },
   "GSW": {
-   "off": -0.427,
-   "def": 0.589,
-   "net": 0.167,
+   "off": -0.419,
+   "def": 0.587,
+   "net": 0.174,
    "rotation": [
     {
      "name": "Stephen Curry",
      "minutes": 30,
-     "o": 4.257,
+     "o": 4.259,
      "d": -1.806
     },
     {
      "name": "Brandin Podziemski",
      "minutes": 30,
-     "o": 0.352,
+     "o": 0.354,
      "d": 0.789
     },
     {
      "name": "Yaxel Lendeborg",
      "minutes": 27,
-     "o": -0.316,
+     "o": -0.314,
      "d": -1.07
     },
     {
      "name": "Draymond Green",
      "minutes": 27,
-     "o": -3.003,
+     "o": -3.001,
      "d": 1.924
     },
     {
      "name": "Gui Santos",
      "minutes": 25,
-     "o": 0.447,
+     "o": 0.449,
      "d": 0.449
     },
     {
      "name": "De'Anthony Melton",
      "minutes": 22,
-     "o": -0.463,
+     "o": -0.461,
      "d": 0.549
     },
     {
      "name": "Kristaps Porzingis",
      "minutes": 20,
-     "o": 0.327,
+     "o": 0.329,
      "d": 1.139
     },
     {
      "name": "Al Horford",
      "minutes": 17,
-     "o": -1.788,
+     "o": -1.786,
      "d": 0.124
     },
     {
      "name": "Gary Payton II",
      "minutes": 13,
-     "o": -1.193,
+     "o": -1.191,
      "d": 0.029
     },
     {
      "name": "Will Richard",
      "minutes": 10,
-     "o": -0.883,
+     "o": -0.881,
      "d": 0.049
     },
     {
      "name": "Malevy Leons",
      "minutes": 8,
-     "o": -1.828,
+     "o": -1.826,
      "d": -0.556
     },
     {
      "name": "Georges Niang",
      "minutes": 5,
-     "o": -1.088,
+     "o": -1.086,
      "d": -0.906
     },
     {
      "name": "Charles Bassey",
      "minutes": 5,
-     "o": -1.018,
+     "o": -1.016,
      "d": -0.066
     },
     {
      "name": "Brandon Williams",
      "minutes": 1,
-     "o": 0.257,
+     "o": 0.259,
      "d": -1.146
     }
    ]
   },
   "HOU": {
-   "off": 2.236,
-   "def": 3.109,
-   "net": 5.341,
+   "off": 2.244,
+   "def": 3.107,
+   "net": 5.348,
    "rotation": [
     {
      "name": "Amen Thompson",
      "minutes": 33,
-     "o": 0.832,
+     "o": 0.834,
      "d": 0.839
     },
     {
      "name": "Kevin Durant",
      "minutes": 31,
-     "o": 1.967,
+     "o": 1.969,
      "d": -0.436
     },
     {
      "name": "Alperen Sengun",
      "minutes": 30,
-     "o": 1.667,
+     "o": 1.669,
      "d": 0.684
     },
     {
      "name": "Jabari Smith Jr.",
      "minutes": 29,
-     "o": -0.173,
+     "o": -0.171,
      "d": 0.184
     },
     {
      "name": "Fred VanVleet",
      "minutes": 25,
-     "o": 0.342,
+     "o": 0.344,
      "d": 0.879
     },
     {
      "name": "Tari Eason",
      "minutes": 24,
-     "o": -0.228,
+     "o": -0.226,
      "d": 1.234
     },
     {
      "name": "Reed Sheppard",
      "minutes": 23,
-     "o": 0.147,
+     "o": 0.149,
      "d": 0.164
     },
     {
      "name": "Marcus Smart",
      "minutes": 21,
-     "o": -0.773,
+     "o": -0.771,
      "d": 1.439
     },
     {
      "name": "Steven Adams",
      "minutes": 15,
-     "o": -0.823,
+     "o": -0.821,
      "d": 1.959
     },
     {
      "name": "Bogdan Bogdanovic",
      "minutes": 9,
-     "o": -0.768,
+     "o": -0.766,
      "d": -0.316
     }
    ]
   },
   "IND": {
-   "off": -0.878,
-   "def": -1.604,
-   "net": -2.485,
+   "off": -0.869,
+   "def": -1.606,
+   "net": -2.478,
    "rotation": [
     {
      "name": "Andrew Nembhard",
      "minutes": 26,
-     "o": -0.548,
+     "o": -0.546,
      "d": -1.041
     },
     {
      "name": "Tyrese Haliburton",
      "minutes": 26,
-     "o": 3.612,
+     "o": 3.614,
      "d": -0.311
     },
     {
      "name": "Pascal Siakam",
      "minutes": 26,
-     "o": 0.982,
+     "o": 0.984,
      "d": -0.121
     },
     {
      "name": "Ivica Zubac",
      "minutes": 25,
-     "o": -0.773,
+     "o": -0.771,
      "d": 0.944
     },
     {
      "name": "Aaron Nesmith",
      "minutes": 23,
-     "o": 0.032,
+     "o": 0.034,
      "d": -0.621
     },
     {
      "name": "Kelly Oubre Jr.",
      "minutes": 20,
-     "o": -0.588,
+     "o": -0.586,
      "d": -0.936
     },
     {
      "name": "Braden Smith",
      "minutes": 13,
-     "o": -1.646,
+     "o": -1.644,
      "d": -0.22
     },
     {
      "name": "Obi Toppin",
      "minutes": 12,
-     "o": 1.102,
+     "o": 1.104,
      "d": -1.106
     },
     {
      "name": "T.J. McConnell",
      "minutes": 11,
-     "o": -0.708,
+     "o": -0.706,
      "d": -0.436
     },
     {
      "name": "Johnny Furphy",
      "minutes": 11,
-     "o": -1.543,
+     "o": -1.541,
      "d": 0.204
     },
     {
      "name": "Larry Nance Jr.",
      "minutes": 11,
-     "o": -2.903,
+     "o": -2.901,
      "d": 0.934
     },
     {
      "name": "Jay Huff",
      "minutes": 11,
-     "o": -1.558,
+     "o": -1.556,
      "d": 0.829
     },
     {
      "name": "Kobe Brown",
      "minutes": 9,
-     "o": -1.083,
+     "o": -1.081,
      "d": -1.531
     },
     {
      "name": "Ben Sheppard",
      "minutes": 8,
-     "o": -1.188,
+     "o": -1.186,
      "d": -0.806
     },
     {
      "name": "Jarace Walker",
      "minutes": 8,
-     "o": -2.333,
+     "o": -2.331,
      "d": -0.861
     }
    ]
   },
   "LAC": {
-   "off": -2.615,
-   "def": -2.473,
-   "net": -5.09,
+   "off": -2.607,
+   "def": -2.475,
+   "net": -5.083,
    "rotation": [
     {
      "name": "Darius Garland",
      "minutes": 32,
-     "o": 2.187,
+     "o": 2.189,
      "d": -1.816
     },
     {
      "name": "Derrick Jones Jr.",
      "minutes": 27,
-     "o": -0.353,
+     "o": -0.351,
      "d": 0.889
     },
     {
      "name": "Rui Hachimura",
      "minutes": 24,
-     "o": -0.773,
+     "o": -0.771,
      "d": -0.786
     },
     {
      "name": "Bradley Beal",
      "minutes": 22,
-     "o": -1.178,
+     "o": -1.176,
      "d": -1.391
     },
     {
      "name": "Jordan Miller",
      "minutes": 22,
-     "o": -0.123,
+     "o": -0.121,
      "d": -1.181
     },
     {
      "name": "Keaton Wagler",
      "minutes": 21,
-     "o": -0.866,
+     "o": -0.864,
      "d": -1.45
     },
     {
      "name": "Brook Lopez",
      "minutes": 17,
-     "o": -2.098,
+     "o": -2.096,
      "d": 1.004
     },
     {
      "name": "Kris Dunn",
      "minutes": 16,
-     "o": -1.108,
+     "o": -1.106,
      "d": 0.849
     },
     {
      "name": "Cameron Christie",
      "minutes": 14,
-     "o": -1.673,
+     "o": -1.671,
      "d": -0.086
     },
     {
      "name": "Gradey Dick",
      "minutes": 13,
-     "o": -1.453,
+     "o": -1.451,
      "d": -0.681
     },
     {
      "name": "Kobe Sanders",
      "minutes": 13,
-     "o": -1.213,
+     "o": -1.211,
      "d": -0.376
     },
     {
      "name": "Isaiah Jackson",
      "minutes": 13,
-     "o": -0.138,
+     "o": -0.136,
      "d": 0.154
     },
     {
      "name": "Baba Miller",
      "minutes": 6,
-     "o": -1.716,
+     "o": -1.714,
      "d": 1.08
     }
    ]
   },
   "LAL": {
-   "off": 2.668,
-   "def": 1.086,
-   "net": 3.75,
+   "off": 2.676,
+   "def": 1.084,
+   "net": 3.757,
    "rotation": [
     {
      "name": "Austin Reaves",
      "minutes": 34,
-     "o": 2.327,
+     "o": 2.329,
      "d": -0.616
     },
     {
      "name": "Luka Doncic",
      "minutes": 33,
-     "o": 4.837,
+     "o": 4.839,
      "d": 0.044
     },
     {
      "name": "Walker Kessler",
      "minutes": 31,
-     "o": 0.137,
+     "o": 0.139,
      "d": 1.404
     },
     {
      "name": "Quentin Grimes",
      "minutes": 26,
-     "o": -0.603,
+     "o": -0.601,
      "d": -0.451
     },
     {
      "name": "Sandro Mamukelashvili",
      "minutes": 24,
-     "o": 0.552,
+     "o": 0.554,
      "d": 0.094
     },
     {
      "name": "Ziaire Williams",
      "minutes": 19,
-     "o": -1.268,
+     "o": -1.266,
      "d": 0.164
     },
     {
      "name": "Collin Sexton",
      "minutes": 17,
-     "o": -0.003,
+     "o": -0.001,
      "d": -1.076
     },
     {
      "name": "Matisse Thybulle",
      "minutes": 17,
-     "o": -1.503,
+     "o": -1.501,
      "d": 2.129
     },
     {
      "name": "Jake LaRavia",
      "minutes": 14,
-     "o": -1.203,
+     "o": -1.201,
      "d": 0.459
     },
     {
      "name": "Kevon Looney",
      "minutes": 9,
-     "o": -1.448,
+     "o": -1.446,
      "d": 0.384
     },
     {
      "name": "Carson Cooper",
      "minutes": 8,
-     "o": -2.916,
+     "o": -2.914,
      "d": 0.11
     },
     {
      "name": "Jarred Vanderbilt",
      "minutes": 8,
-     "o": -1.568,
+     "o": -1.566,
      "d": 1.089
     }
    ]
   },
   "MEM": {
-   "off": -0.985,
-   "def": -0.595,
-   "net": -1.58,
+   "off": -0.953,
+   "def": -0.769,
+   "net": -1.724,
    "rotation": [
     {
      "name": "Cedric Coward",
      "minutes": 30,
-     "o": 0.567,
-     "d": 0.014
+     "o": 0.609,
+     "d": 0.034
     },
     {
      "name": "Ty Jerome",
      "minutes": 27,
-     "o": 2.197,
-     "d": -0.836
+     "o": 2.204,
+     "d": -0.891
     },
     {
      "name": "Cameron Boozer",
      "minutes": 27,
-     "o": -0.676,
-     "d": 0.21
+     "o": -0.554,
+     "d": 0.22
     },
     {
      "name": "Zach Edey",
      "minutes": 24,
-     "o": -0.738,
-     "d": 1.554
+     "o": -0.766,
+     "d": 1.424
     },
     {
      "name": "Scotty Pippen Jr.",
      "minutes": 22,
-     "o": -0.878,
-     "d": 0.309
+     "o": -0.836,
+     "d": 0.204
     },
     {
      "name": "Jaylen Wells",
      "minutes": 21,
-     "o": 0.347,
-     "d": -1.151
+     "o": 0.334,
+     "d": -1.186
     },
     {
      "name": "Jerami Grant",
      "minutes": 17,
-     "o": -1.098,
-     "d": -0.771
+     "o": -1.091,
+     "d": -0.806
     },
     {
      "name": "Isaiah Stewart",
      "minutes": 17,
-     "o": -1.923,
-     "d": 0.919
+     "o": -1.976,
+     "d": 0.904
     },
     {
      "name": "Cam Spencer",
      "minutes": 16,
-     "o": 0.987,
-     "d": -1.241
+     "o": 0.939,
+     "d": -1.201
     },
     {
      "name": "Quinten Post",
      "minutes": 13,
-     "o": -1.363,
-     "d": 0.244
+     "o": -1.401,
+     "d": 0.279
     },
     {
      "name": "Olivier-Maxence Prosper",
      "minutes": 9,
-     "o": -0.698,
-     "d": -0.686
+     "o": -0.756,
+     "d": -0.776
     },
     {
      "name": "Taylor Hendricks",
      "minutes": 9,
-     "o": -0.493,
-     "d": -0.246
+     "o": -0.561,
+     "d": -0.346
     },
     {
      "name": "Richie Saunders",
      "minutes": 8,
-     "o": -1.816,
+     "o": -1.814,
      "d": -0.82
     }
    ]
   },
   "MIA": {
-   "off": 0.475,
-   "def": 0.43,
-   "net": 0.907,
+   "off": 0.483,
+   "def": 0.428,
+   "net": 0.914,
    "rotation": [
     {
      "name": "Bam Adebayo",
      "minutes": 32,
-     "o": 1.207,
+     "o": 1.209,
      "d": 2.084
     },
     {
      "name": "Giannis Antetokounmpo",
      "minutes": 31,
-     "o": 2.957,
+     "o": 2.959,
      "d": 1.639
     },
     {
      "name": "Andrew Wiggins",
      "minutes": 28,
-     "o": -1.128,
+     "o": -1.126,
      "d": -0.786
     },
     {
      "name": "Davion Mitchell",
      "minutes": 27,
-     "o": 0.467,
+     "o": 0.469,
      "d": 0.244
     },
     {
      "name": "Pelle Larsson",
      "minutes": 27,
-     "o": -0.243,
+     "o": -0.241,
      "d": -0.256
     },
     {
      "name": "Tim Hardaway Jr.",
      "minutes": 18,
-     "o": -0.493,
+     "o": -0.491,
      "d": -1.526
     },
     {
      "name": "Klay Thompson",
      "minutes": 18,
-     "o": -0.733,
+     "o": -0.731,
      "d": -1.076
     },
     {
      "name": "Nikola Jovic",
      "minutes": 18,
-     "o": -1.128,
+     "o": -1.126,
      "d": 0.199
     },
     {
      "name": "Bobby Portis",
      "minutes": 18,
-     "o": -0.668,
+     "o": -0.666,
      "d": -1.026
     },
     {
      "name": "Simone Fontecchio",
      "minutes": 13,
-     "o": -0.513,
+     "o": -0.511,
      "d": -0.251
     },
     {
      "name": "Nick Richards",
      "minutes": 10,
-     "o": -2.383,
+     "o": -2.381,
      "d": -0.661
     }
    ]
   },
   "MIL": {
-   "off": -2.507,
-   "def": -3.284,
-   "net": -5.784,
+   "off": -2.498,
+   "def": -3.286,
+   "net": -5.778,
    "rotation": [
     {
      "name": "Tyler Herro",
      "minutes": 28,
-     "o": 1.407,
+     "o": 1.409,
      "d": -1.671
     },
     {
      "name": "Ryan Rollins",
      "minutes": 25,
-     "o": -0.108,
+     "o": -0.106,
      "d": -0.226
     },
     {
      "name": "Jaime Jaquez Jr.",
      "minutes": 24,
-     "o": -0.348,
+     "o": -0.346,
      "d": -0.751
     },
     {
      "name": "Myles Turner",
      "minutes": 24,
-     "o": -1.338,
+     "o": -1.336,
      "d": 1.084
     },
     {
      "name": "Kel'el Ware",
      "minutes": 24,
-     "o": -0.333,
+     "o": -0.331,
      "d": -0.661
     },
     {
      "name": "Kasparas Jakucionis",
      "minutes": 18,
-     "o": 0.297,
+     "o": 0.299,
      "d": -0.476
     },
     {
      "name": "Kyle Kuzma",
      "minutes": 18,
-     "o": -2.533,
+     "o": -2.531,
      "d": -1.611
     },
     {
      "name": "Brayden Burries",
      "minutes": 17,
-     "o": -0.326,
+     "o": -0.324,
      "d": -0.6
     },
     {
      "name": "AJ Green",
      "minutes": 17,
-     "o": 0.137,
+     "o": 0.139,
      "d": -0.296
     },
     {
      "name": "Pete Nance",
      "minutes": 17,
-     "o": -1.218,
+     "o": -1.216,
      "d": -0.711
     },
     {
      "name": "Gary Trent Jr.",
      "minutes": 10,
-     "o": -1.128,
+     "o": -1.126,
      "d": -2.001
     },
     {
      "name": "Ousmane Dieng",
      "minutes": 9,
-     "o": -1.848,
+     "o": -1.846,
      "d": -0.786
     },
     {
      "name": "Caris LeVert",
      "minutes": 5,
-     "o": -1.983,
+     "o": -1.981,
      "d": 0.164
     },
     {
      "name": "Nate Ament",
      "minutes": 4,
-     "o": -2.376,
+     "o": -2.374,
      "d": -0.82
     }
    ]
   },
   "MIN": {
-   "off": 0.631,
-   "def": 1.49,
-   "net": 2.125,
+   "off": 0.639,
+   "def": 1.488,
+   "net": 2.132,
    "rotation": [
     {
      "name": "Anthony Edwards",
      "minutes": 32,
-     "o": 3.592,
+     "o": 3.594,
      "d": -0.531
     },
     {
      "name": "LaMelo Ball",
      "minutes": 30,
-     "o": 3.202,
+     "o": 3.204,
      "d": -0.176
     },
     {
      "name": "Jaden McDaniels",
      "minutes": 29,
-     "o": -0.708,
+     "o": -0.706,
      "d": 1.064
     },
     {
      "name": "Rudy Gobert",
      "minutes": 29,
-     "o": -1.963,
+     "o": -1.961,
      "d": 3.644
     },
     {
      "name": "Ayo Dosunmu",
      "minutes": 27,
-     "o": -0.703,
+     "o": -0.701,
      "d": -0.241
     },
     {
      "name": "Jonathan Kuminga",
      "minutes": 22,
-     "o": -1.083,
+     "o": -1.081,
      "d": 0.454
     },
     {
      "name": "Joan Beringer",
      "minutes": 18,
-     "o": 0.052,
+     "o": 0.054,
      "d": 0.449
     },
     {
      "name": "Terrence Shannon Jr.",
      "minutes": 16,
-     "o": -0.563,
+     "o": -0.561,
      "d": -1.781
     },
     {
      "name": "Cody Williams",
      "minutes": 15,
-     "o": -2.688,
+     "o": -2.686,
      "d": -1.281
     },
     {
      "name": "Jaylen Clark",
      "minutes": 9,
-     "o": -0.648,
+     "o": -0.646,
      "d": 0.594
     },
     {
      "name": "Nah'Shon Hyland",
      "minutes": 8,
-     "o": 0.562,
+     "o": 0.564,
      "d": -0.646
     },
     {
      "name": "Johni Broome",
      "minutes": 5,
-     "o": -2.733,
+     "o": -2.731,
      "d": -0.771
     }
    ]
   },
   "NOP": {
-   "off": -0.689,
-   "def": -3.789,
-   "net": -4.474,
+   "off": -0.681,
+   "def": -3.791,
+   "net": -4.467,
    "rotation": [
     {
      "name": "Trey Murphy III",
      "minutes": 31,
-     "o": 0.617,
+     "o": 0.619,
      "d": -0.541
     },
     {
      "name": "Zion Williamson",
      "minutes": 28,
-     "o": 1.742,
+     "o": 1.744,
      "d": -0.696
     },
     {
      "name": "Jalen Green",
      "minutes": 27,
-     "o": 0.257,
+     "o": 0.259,
      "d": -1.586
     },
     {
      "name": "Jeremiah Fears",
      "minutes": 26,
-     "o": -0.558,
+     "o": -0.556,
      "d": -1.506
     },
     {
      "name": "Saddiq Bey",
      "minutes": 26,
-     "o": 0.297,
+     "o": 0.299,
      "d": -1.431
     },
     {
      "name": "Herb Jones",
      "minutes": 22,
-     "o": -0.963,
+     "o": -0.961,
      "d": 1.664
     },
     {
      "name": "Derik Queen",
      "minutes": 22,
-     "o": -0.508,
+     "o": -0.506,
      "d": -0.831
     },
     {
      "name": "Yves Missi",
      "minutes": 18,
-     "o": -0.978,
+     "o": -0.976,
      "d": -0.011
     },
     {
      "name": "Bennedict Mathurin",
      "minutes": 16,
-     "o": -1.548,
+     "o": -1.546,
      "d": -1.126
     },
     {
      "name": "Jordan Poole",
      "minutes": 13,
-     "o": -0.568,
+     "o": -0.566,
      "d": -1.136
     },
     {
      "name": "AJ Johnson",
      "minutes": 7,
-     "o": -2.328,
+     "o": -2.326,
      "d": -1.526
     },
     {
      "name": "Karlo Matkovic",
      "minutes": 4,
-     "o": -1.413,
+     "o": -1.411,
      "d": 0.459
     }
    ]
   },
   "NYK": {
-   "off": 2.262,
-   "def": 1.487,
-   "net": 3.756,
+   "off": 2.27,
+   "def": 1.485,
+   "net": 3.762,
    "rotation": [
     {
      "name": "Jalen Brunson",
      "minutes": 31,
-     "o": 3.787,
+     "o": 3.789,
      "d": -1.271
     },
     {
      "name": "Mikal Bridges",
      "minutes": 31,
-     "o": -0.298,
+     "o": -0.296,
      "d": 0.159
     },
     {
      "name": "OG Anunoby",
      "minutes": 31,
-     "o": 0.837,
+     "o": 0.839,
      "d": 1.754
     },
     {
      "name": "Karl-Anthony Towns",
      "minutes": 30,
-     "o": 2.427,
+     "o": 2.429,
      "d": 0.999
     },
     {
      "name": "Josh Hart",
      "minutes": 28,
-     "o": -0.838,
+     "o": -0.836,
      "d": 0.589
     },
     {
      "name": "Miles McBride",
      "minutes": 16,
-     "o": 0.352,
+     "o": 0.354,
      "d": 0.839
     },
     {
      "name": "Landry Shamet",
      "minutes": 16,
-     "o": -0.268,
+     "o": -0.266,
      "d": 0.299
     },
     {
      "name": "Andre Drummond",
      "minutes": 15,
-     "o": -2.568,
+     "o": -2.566,
      "d": 0.739
     },
     {
      "name": "Jordan Clarkson",
      "minutes": 14,
-     "o": -0.748,
+     "o": -0.746,
      "d": -1.201
     },
     {
      "name": "Jose Alvarado",
      "minutes": 11,
-     "o": -0.678,
+     "o": -0.676,
      "d": 0.949
     },
     {
      "name": "Dalton Knecht",
      "minutes": 8,
-     "o": -0.578,
+     "o": -0.576,
      "d": -1.626
     },
     {
      "name": "Mohamed Diawara",
      "minutes": 7,
-     "o": -1.838,
+     "o": -1.836,
      "d": -0.226
     },
     {
      "name": "James Wiseman",
      "minutes": 2,
-     "o": -2.613,
+     "o": -2.611,
      "d": -0.201
     }
    ]
   },
   "OKC": {
-   "off": 1.764,
-   "def": 5.465,
-   "net": 7.226,
+   "off": 1.773,
+   "def": 5.463,
+   "net": 7.233,
    "rotation": [
     {
      "name": "Shai Gilgeous-Alexander",
      "minutes": 28,
-     "o": 5.267,
+     "o": 5.269,
      "d": 1.074
     },
     {
      "name": "Chet Holmgren",
      "minutes": 24,
-     "o": 1.017,
+     "o": 1.019,
      "d": 2.674
     },
     {
      "name": "Cason Wallace",
      "minutes": 23,
-     "o": -0.323,
+     "o": -0.321,
      "d": 1.414
     },
     {
      "name": "Jalen Williams",
      "minutes": 23,
-     "o": 0.477,
+     "o": 0.479,
      "d": 1.009
     },
     {
      "name": "Ajay Mitchell",
      "minutes": 22,
-     "o": 0.382,
+     "o": 0.384,
      "d": 0.839
     },
     {
      "name": "Isaiah Hartenstein",
      "minutes": 20,
-     "o": 0.292,
+     "o": 0.294,
      "d": 2.574
     },
     {
      "name": "Jared McCain",
      "minutes": 19,
-     "o": -0.128,
+     "o": -0.126,
      "d": -1.051
     },
     {
      "name": "Micah Peavy",
      "minutes": 16,
-     "o": -2.388,
+     "o": -2.386,
      "d": -0.136
     },
     {
      "name": "Alex Caruso",
      "minutes": 15,
-     "o": -0.518,
+     "o": -0.516,
      "d": 3.214
     },
     {
      "name": "Jaylin Williams",
      "minutes": 14,
-     "o": -0.813,
+     "o": -0.811,
      "d": 1.494
     },
     {
      "name": "Nique Clifford",
      "minutes": 11,
-     "o": -1.868,
+     "o": -1.866,
      "d": -0.001
     },
     {
      "name": "Aday Mara",
      "minutes": 11,
-     "o": -1.756,
+     "o": -1.754,
      "d": -0.46
     },
     {
      "name": "Kenrich Williams",
      "minutes": 10,
-     "o": -1.068,
+     "o": -1.066,
      "d": 0.669
     },
     {
      "name": "Bennett Stirtz",
      "minutes": 4,
-     "o": 0.604,
+     "o": 0.606,
      "d": -0.82
     }
    ]
   },
   "ORL": {
-   "off": -0.935,
-   "def": 2.944,
-   "net": 2.01,
+   "off": -0.927,
+   "def": 2.942,
+   "net": 2.017,
    "rotation": [
     {
      "name": "Kevin Porter Jr.",
      "minutes": 29,
-     "o": -0.338,
+     "o": -0.336,
      "d": 0.319
     },
     {
      "name": "Paolo Banchero",
      "minutes": 29,
-     "o": 0.707,
+     "o": 0.709,
      "d": -0.716
     },
     {
      "name": "Desmond Bane",
      "minutes": 25,
-     "o": 0.987,
+     "o": 0.989,
      "d": -0.256
     },
     {
      "name": "Franz Wagner",
      "minutes": 25,
-     "o": 1.962,
+     "o": 1.964,
      "d": 0.734
     },
     {
      "name": "Wendell Carter Jr.",
      "minutes": 25,
-     "o": -1.083,
+     "o": -1.081,
      "d": 1.889
     },
     {
      "name": "Anthony Black",
      "minutes": 23,
-     "o": -1.313,
+     "o": -1.311,
      "d": 1.174
     },
     {
      "name": "Jalen Suggs",
      "minutes": 22,
-     "o": -0.608,
+     "o": -0.606,
      "d": 1.784
     },
     {
      "name": "Tristan Da Silva",
      "minutes": 18,
-     "o": -0.218,
+     "o": -0.216,
      "d": -0.091
     },
     {
      "name": "Nikola Vucevic",
      "minutes": 11,
-     "o": -1.908,
+     "o": -1.906,
      "d": 0.049
     },
     {
      "name": "Goga Bitadze",
      "minutes": 11,
-     "o": -0.623,
+     "o": -0.621,
      "d": 1.724
     },
     {
      "name": "Jase Richardson",
      "minutes": 8,
-     "o": -1.128,
+     "o": -1.126,
      "d": -1.061
     },
     {
      "name": "Jonathan Isaac",
      "minutes": 8,
-     "o": -1.698,
+     "o": -1.696,
      "d": 2.969
     },
     {
      "name": "Jevon Carter",
      "minutes": 6,
-     "o": -1.208,
+     "o": -1.206,
      "d": -0.466
     }
    ]
   },
   "PHI": {
-   "off": 2.02,
-   "def": -1.296,
-   "net": 0.722,
+   "off": 2.028,
+   "def": -1.298,
+   "net": 0.728,
    "rotation": [
     {
      "name": "Tyrese Maxey",
      "minutes": 34,
-     "o": 2.117,
+     "o": 2.119,
      "d": -0.716
     },
     {
      "name": "VJ Edgecombe",
      "minutes": 32,
-     "o": 0.292,
+     "o": 0.294,
      "d": 0.019
     },
     {
      "name": "Jaylen Brown",
      "minutes": 32,
-     "o": 1.317,
+     "o": 1.319,
      "d": -0.901
     },
     {
      "name": "Joel Embiid",
      "minutes": 28,
-     "o": 1.437,
+     "o": 1.439,
      "d": 1.259
     },
     {
      "name": "LeBron James",
      "minutes": 27,
-     "o": 1.132,
+     "o": 1.134,
      "d": -0.501
     },
     {
      "name": "Anfernee Simons",
      "minutes": 22,
-     "o": 0.042,
+     "o": 0.044,
      "d": -1.936
     },
     {
      "name": "Kentavious Caldwell-Pope",
      "minutes": 20,
-     "o": -2.078,
+     "o": -2.076,
      "d": 0.074
     },
     {
      "name": "Dean Wade",
      "minutes": 15,
-     "o": -0.798,
+     "o": -0.796,
      "d": 1.114
     },
     {
      "name": "Labaron Philon Jr.",
      "minutes": 10,
-     "o": -2.266,
+     "o": -2.264,
      "d": -0.97
     },
     {
      "name": "Dominick Barlow",
      "minutes": 8,
-     "o": -0.988,
+     "o": -0.986,
      "d": 0.904
     },
     {
      "name": "Adem Bona",
      "minutes": 7,
-     "o": -1.833,
+     "o": -1.831,
      "d": 0.764
     },
     {
      "name": "Justin Edwards",
      "minutes": 5,
-     "o": -0.853,
+     "o": -0.851,
      "d": -1.391
     }
    ]
   },
   "PHX": {
-   "off": -0.578,
-   "def": -0.615,
-   "net": -1.187,
+   "off": -0.57,
+   "def": -0.617,
+   "net": -1.18,
    "rotation": [
     {
      "name": "Devin Booker",
      "minutes": 30,
-     "o": 2.497,
+     "o": 2.499,
      "d": -1.086
     },
     {
      "name": "Dejounte Murray",
      "minutes": 29,
-     "o": -0.053,
+     "o": -0.051,
      "d": -0.516
     },
     {
      "name": "Miles Bridges",
      "minutes": 28,
-     "o": 0.047,
+     "o": 0.049,
      "d": -0.896
     },
     {
      "name": "Dillon Brooks",
      "minutes": 27,
-     "o": -0.443,
+     "o": -0.441,
      "d": -0.746
     },
     {
      "name": "Oso Ighodaro",
      "minutes": 25,
-     "o": -1.403,
+     "o": -1.401,
      "d": 1.929
     },
     {
      "name": "Collin Gillespie",
      "minutes": 22,
-     "o": 0.667,
+     "o": 0.669,
      "d": 0.424
     },
     {
      "name": "Khaman Maluach",
      "minutes": 21,
-     "o": -2.003,
+     "o": -2.001,
      "d": 0.789
     },
     {
      "name": "Luke Kennard",
      "minutes": 16,
-     "o": 0.732,
+     "o": 0.734,
      "d": -1.046
     },
     {
      "name": "Jordan Goodwin",
      "minutes": 13,
-     "o": -0.368,
+     "o": -0.366,
      "d": 0.774
     },
     {
      "name": "Drew Timme",
      "minutes": 9,
-     "o": -1.893,
+     "o": -1.891,
      "d": -0.646
     },
     {
      "name": "Rasheer Fleming",
      "minutes": 8,
-     "o": -0.958,
+     "o": -0.956,
      "d": 0.369
     },
     {
      "name": "Duop Reath",
      "minutes": 7,
-     "o": -0.953,
+     "o": -0.951,
      "d": -0.356
     },
     {
      "name": "Ryan Dunn",
      "minutes": 5,
-     "o": -1.298,
+     "o": -1.296,
      "d": 0.819
     }
    ]
   },
   "POR": {
-   "off": 2.964,
-   "def": 0.561,
-   "net": 3.526,
+   "off": 2.972,
+   "def": 0.559,
+   "net": 3.532,
    "rotation": [
     {
      "name": "Deni Avdija",
      "minutes": 34,
-     "o": 1.997,
+     "o": 1.999,
      "d": -0.371
     },
     {
      "name": "Toumani Camara",
      "minutes": 31,
-     "o": -0.368,
+     "o": -0.366,
      "d": 0.879
     },
     {
      "name": "Donovan Clingan",
      "minutes": 30,
-     "o": 0.302,
+     "o": 0.304,
      "d": 1.809
     },
     {
      "name": "Damian Lillard",
      "minutes": 29,
-     "o": 2.487,
+     "o": 2.489,
      "d": -1.616
     },
     {
      "name": "Jrue Holiday",
      "minutes": 29,
-     "o": 0.582,
+     "o": 0.584,
      "d": 0.219
     },
     {
      "name": "Ja Morant",
      "minutes": 28,
-     "o": 1.527,
+     "o": 1.529,
      "d": -0.351
     },
     {
      "name": "Scoot Henderson",
      "minutes": 27,
-     "o": -1.268,
+     "o": -1.266,
      "d": -0.761
     },
     {
      "name": "Robert Williams III",
      "minutes": 17,
-     "o": 0.062,
+     "o": 0.064,
      "d": 1.964
     },
     {
      "name": "Vit Krejci",
      "minutes": 10,
-     "o": -0.868,
+     "o": -0.866,
      "d": -0.096
     },
     {
      "name": "Yang Hansen",
      "minutes": 5,
-     "o": -3.223,
+     "o": -3.221,
      "d": -0.121
     }
    ]
   },
   "SAC": {
-   "off": -3.36,
-   "def": -3.336,
-   "net": -6.704,
+   "off": -3.352,
+   "def": -3.338,
+   "net": -6.697,
    "rotation": [
     {
      "name": "Keegan Murray",
      "minutes": 33,
-     "o": -0.588,
+     "o": -0.586,
      "d": 0.329
     },
     {
      "name": "Domantas Sabonis",
      "minutes": 31,
-     "o": -0.568,
+     "o": -0.566,
      "d": 0.069
     },
     {
      "name": "Darius Acuff Jr.",
      "minutes": 29,
-     "o": 0.204,
+     "o": 0.206,
      "d": -2.07
     },
     {
      "name": "Zach LaVine",
      "minutes": 29,
-     "o": -0.303,
+     "o": -0.301,
      "d": -2.231
     },
     {
      "name": "Maxime Raynaud",
      "minutes": 22,
-     "o": -1.053,
+     "o": -1.051,
      "d": -1.671
     },
     {
      "name": "Malik Monk",
      "minutes": 20,
-     "o": 0.007,
+     "o": 0.009,
      "d": -1.166
     },
     {
      "name": "Dylan Cardwell",
      "minutes": 20,
-     "o": -1.498,
+     "o": -1.496,
      "d": 2.109
     },
     {
      "name": "De'Andre Hunter",
      "minutes": 19,
-     "o": -1.123,
+     "o": -1.121,
      "d": -0.971
     },
     {
      "name": "Precious Achiuwa",
      "minutes": 18,
-     "o": -0.913,
+     "o": -0.911,
      "d": 0.394
     },
     {
      "name": "Gabe Vincent",
      "minutes": 11,
-     "o": -1.418,
+     "o": -1.416,
      "d": -0.926
     },
     {
      "name": "Sean Pedulla",
      "minutes": 4,
-     "o": -1.633,
+     "o": -1.631,
      "d": -1.231
     },
     {
      "name": "Alex Karaban",
      "minutes": 4,
-     "o": -2.866,
+     "o": -2.864,
      "d": -0.28
     }
    ]
   },
   "SAS": {
-   "off": 3.078,
-   "def": 3.671,
-   "net": 6.739,
+   "off": 3.08,
+   "def": 3.644,
+   "net": 6.711,
    "rotation": [
     {
      "name": "Victor Wembanyama",
      "minutes": 29,
-     "o": 3.137,
-     "d": 4.124
+     "o": 3.139,
+     "d": 4.114
     },
     {
      "name": "Stephon Castle",
      "minutes": 28,
-     "o": 0.217,
-     "d": -0.246
+     "o": 0.234,
+     "d": -0.186
     },
     {
      "name": "Dylan Harper",
      "minutes": 27,
-     "o": 1.562,
-     "d": 0.789
+     "o": 1.589,
+     "d": 0.774
     },
     {
      "name": "Devin Vassell",
      "minutes": 26,
-     "o": 0.447,
-     "d": 0.579
+     "o": 0.464,
+     "d": 0.569
     },
     {
      "name": "De'Aaron Fox",
      "minutes": 24,
-     "o": 1.802,
-     "d": 0.379
+     "o": 1.804,
+     "d": 0.369
     },
     {
      "name": "Julian Champagnie",
      "minutes": 23,
-     "o": 0.592,
-     "d": 0.599
+     "o": 0.589,
+     "d": 0.554
     },
     {
      "name": "Tobias Harris",
      "minutes": 23,
-     "o": -0.238,
+     "o": -0.236,
      "d": 0.344
     },
     {
      "name": "Keldon Johnson",
      "minutes": 17,
-     "o": -0.223,
-     "d": -0.251
+     "o": -0.291,
+     "d": -0.276
     },
     {
      "name": "Luke Kornet",
      "minutes": 16,
-     "o": -0.973,
-     "d": 1.189
+     "o": -0.981,
+     "d": 1.184
     },
     {
      "name": "Carter Bryant",
      "minutes": 14,
-     "o": -2.133,
-     "d": -0.156
+     "o": -2.141,
+     "d": -0.166
     },
     {
      "name": "David Jones-Garcia",
@@ -2303,202 +2303,202 @@
     {
      "name": "Harrison Barnes",
      "minutes": 5,
-     "o": -0.038,
+     "o": -0.076,
      "d": -1.061
     }
    ]
   },
   "TOR": {
-   "off": 1.454,
-   "def": 2.786,
-   "net": 4.237,
+   "off": 1.462,
+   "def": 2.784,
+   "net": 4.244,
    "rotation": [
     {
      "name": "Immanuel Quickley",
      "minutes": 32,
-     "o": 1.167,
+     "o": 1.169,
      "d": 0.274
     },
     {
      "name": "Scottie Barnes",
      "minutes": 32,
-     "o": 0.887,
+     "o": 0.889,
      "d": 1.719
     },
     {
      "name": "Kawhi Leonard",
      "minutes": 30,
-     "o": 3.857,
+     "o": 3.859,
      "d": 0.914
     },
     {
      "name": "R.J. Barrett",
      "minutes": 29,
-     "o": 1.012,
+     "o": 1.014,
      "d": -1.076
     },
     {
      "name": "Collin Murray-Boyles",
      "minutes": 26,
-     "o": -0.828,
+     "o": -0.826,
      "d": 1.024
     },
     {
      "name": "Jakob Poeltl",
      "minutes": 25,
-     "o": -0.433,
+     "o": -0.431,
      "d": 1.714
     },
     {
      "name": "Ja'Kobe Walter",
      "minutes": 24,
-     "o": -1.143,
+     "o": -1.141,
      "d": -0.591
     },
     {
      "name": "Jamal Shead",
      "minutes": 20,
-     "o": -0.993,
+     "o": -0.991,
      "d": 0.304
     },
     {
      "name": "Kyle Anderson",
      "minutes": 15,
-     "o": -3.173,
+     "o": -3.171,
      "d": 1.294
     },
     {
      "name": "Kevin McCullar Jr.",
      "minutes": 7,
-     "o": -2.383,
+     "o": -2.381,
      "d": -0.591
     }
    ]
   },
   "UTA": {
-   "off": -2.526,
-   "def": -1.624,
-   "net": -4.15,
+   "off": -2.517,
+   "def": -1.626,
+   "net": -4.143,
    "rotation": [
     {
      "name": "Lauri Markkanen",
      "minutes": 30,
-     "o": 1.687,
+     "o": 1.689,
      "d": 0.154
     },
     {
      "name": "Keyonte George",
      "minutes": 28,
-     "o": 0.917,
+     "o": 0.919,
      "d": -2.811
     },
     {
      "name": "Jaren Jackson Jr.",
      "minutes": 27,
-     "o": -0.703,
+     "o": -0.701,
      "d": 1.759
     },
     {
      "name": "Darryn Peterson",
      "minutes": 26,
-     "o": -0.616,
+     "o": -0.614,
      "d": -0.4
     },
     {
      "name": "Ace Bailey",
      "minutes": 26,
-     "o": -1.233,
+     "o": -1.231,
      "d": -0.996
     },
     {
      "name": "Jusuf Nurkic",
      "minutes": 24,
-     "o": -2.328,
+     "o": -2.326,
      "d": 2.194
     },
     {
      "name": "Cam Thomas",
      "minutes": 14,
-     "o": 0.507,
+     "o": 0.509,
      "d": -2.866
     },
     {
      "name": "Jaxson Hayes",
      "minutes": 14,
-     "o": -1.038,
+     "o": -1.036,
      "d": 1.089
     },
     {
      "name": "Isaiah Collier",
      "minutes": 11,
-     "o": -1.718,
+     "o": -1.716,
      "d": -1.691
     },
     {
      "name": "Brice Sensabaugh",
      "minutes": 9,
-     "o": -0.013,
+     "o": -0.011,
      "d": -2.211
     },
     {
      "name": "Josh Okogie",
      "minutes": 7,
-     "o": -1.458,
+     "o": -1.456,
      "d": 1.099
     },
     {
      "name": "Kobe Bufkin",
      "minutes": 7,
-     "o": -1.993,
+     "o": -1.991,
      "d": -0.771
     },
     {
      "name": "Jonas Aidoo",
      "minutes": 7,
-     "o": -3.446,
+     "o": -3.444,
      "d": -0.33
     },
     {
      "name": "Kyle Filipowski",
      "minutes": 6,
-     "o": 0.237,
+     "o": 0.239,
      "d": -0.566
     },
     {
      "name": "Josh Green",
      "minutes": 4,
-     "o": -1.058,
+     "o": -1.056,
      "d": 0.494
     }
    ]
   },
   "WAS": {
-   "off": -2.978,
-   "def": -3.079,
-   "net": -6.069,
+   "off": -3.138,
+   "def": -3.001,
+   "net": -6.15,
    "rotation": [
     {
      "name": "Trae Young",
      "minutes": 29,
-     "o": 2.912,
+     "o": 2.914,
      "d": -2.471
     },
     {
      "name": "Anthony Davis",
      "minutes": 28,
-     "o": 0.212,
+     "o": 0.214,
      "d": 1.554
     },
     {
      "name": "Kyshawn George",
      "minutes": 27,
-     "o": -1.028,
+     "o": -1.026,
      "d": -0.126
     },
     {
      "name": "AJ Dybantsa",
      "minutes": 25,
-     "o": -0.886,
+     "o": -0.884,
      "d": -1.35
     },
     {
@@ -2510,13 +2510,13 @@
     {
      "name": "Tre Johnson",
      "minutes": 19,
-     "o": -0.998,
+     "o": -0.996,
      "d": -1.596
     },
     {
      "name": "Bilal Coulibaly",
      "minutes": 19,
-     "o": -1.403,
+     "o": -1.401,
      "d": -0.356
     },
     {
@@ -2528,32 +2528,32 @@
     {
      "name": "Deandre Ayton",
      "minutes": 15,
-     "o": -1.428,
+     "o": -1.426,
      "d": 0.454
     },
     {
      "name": "Justin Champagnie",
      "minutes": 12,
-     "o": 0.427,
+     "o": 0.429,
      "d": -0.446
     },
     {
      "name": "Will Riley",
      "minutes": 10,
-     "o": -1.388,
+     "o": -1.386,
      "d": -2.131
     },
     {
      "name": "Khris Middleton",
      "minutes": 8,
-     "o": -1.128,
+     "o": -1.126,
      "d": -1.151
     },
     {
      "name": "John Ukomadu",
      "minutes": 8,
-     "o": -1,
-     "d": -1
+     "o": -2.004,
+     "d": -0.52
     }
    ]
   }
