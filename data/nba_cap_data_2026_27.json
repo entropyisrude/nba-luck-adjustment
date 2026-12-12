@@ -961,6 +961,21 @@
           "rights": null
         },
         {
+          "player": "Jordan Poole",
+          "category": "active_roster",
+          "position": "SG",
+          "age": 27,
+          "contract_type": "RK-EXT",
+          "cap_hit": 34044642,
+          "base_salary": 34044642,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 34044642,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Drake Powell",
           "category": "active_roster",
           "position": "SF",
@@ -972,6 +987,21 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 3540600,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
+          "player": "Trey Murphy III",
+          "category": "active_roster",
+          "position": "SF",
+          "age": 26,
+          "contract_type": "RK-EXT",
+          "cap_hit": 27000000,
+          "base_salary": 27000000,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 27000000,
           "qualifying_offer": null,
           "rights": null
         },
@@ -1021,21 +1051,6 @@
           "rights": null
         },
         {
-          "player": "Terance Mann",
-          "category": "active_roster",
-          "position": "SG",
-          "age": 30,
-          "contract_type": "VET-EXT",
-          "cap_hit": 15500000,
-          "base_salary": 15500000,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 15500000,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Grant Nelson",
           "category": "active_roster",
           "position": "SF",
@@ -1047,21 +1062,6 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": null,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "Michael Porter Jr.",
-          "category": "active_roster",
-          "position": "SF",
-          "age": 28,
-          "contract_type": "DRK-EXT",
-          "cap_hit": 40806150,
-          "base_salary": 40806150,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 40806150,
           "qualifying_offer": null,
           "rights": null
         },
@@ -7455,21 +7455,6 @@
           "rights": null
         },
         {
-          "player": "Jordan Poole",
-          "category": "active_roster",
-          "position": "SG",
-          "age": 27,
-          "contract_type": "RK-EXT",
-          "cap_hit": 34044642,
-          "base_salary": 34044642,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 34044642,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Jalen Green",
           "category": "active_roster",
           "position": "SG",
@@ -7575,6 +7560,36 @@
           "rights": null
         },
         {
+          "player": "Terance Mann",
+          "category": "active_roster",
+          "position": "SG",
+          "age": 30,
+          "contract_type": "VET-EXT",
+          "cap_hit": 15500000,
+          "base_salary": 15500000,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 15500000,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
+          "player": "Michael Porter Jr.",
+          "category": "active_roster",
+          "position": "SF",
+          "age": 28,
+          "contract_type": "DRK-EXT",
+          "cap_hit": 40806150,
+          "base_salary": 40806150,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 40806150,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Karlo Matkovic",
           "category": "active_roster",
           "position": "PF",
@@ -7631,21 +7646,6 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": null,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "Trey Murphy III",
-          "category": "active_roster",
-          "position": "SF",
-          "age": 26,
-          "contract_type": "RK-EXT",
-          "cap_hit": 27000000,
-          "base_salary": 27000000,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 27000000,
           "qualifying_offer": null,
           "rights": null
         },
@@ -12405,6 +12405,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-11T02:52:12.775492+00:00",
+  "roster_synced_at": "2026-12-12T02:43:09.222126+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
