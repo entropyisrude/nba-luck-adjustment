@@ -961,21 +961,6 @@
           "rights": null
         },
         {
-          "player": "Jordan Poole",
-          "category": "active_roster",
-          "position": "SG",
-          "age": 27,
-          "contract_type": "RK-EXT",
-          "cap_hit": 34044642,
-          "base_salary": 34044642,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 34044642,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Drake Powell",
           "category": "active_roster",
           "position": "SF",
@@ -1047,6 +1032,21 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 4002000,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
+          "player": "Jordan Poole",
+          "category": "active_roster",
+          "position": "SG",
+          "age": 27,
+          "contract_type": "RK-EXT",
+          "cap_hit": 34044642,
+          "base_salary": 34044642,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 34044642,
           "qualifying_offer": null,
           "rights": null
         },
@@ -12405,6 +12405,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-12T02:43:09.222126+00:00",
+  "roster_synced_at": "2026-12-13T01:25:03.521052+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
