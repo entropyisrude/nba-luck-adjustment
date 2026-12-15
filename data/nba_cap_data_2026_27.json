@@ -1704,6 +1704,21 @@
           "rights": null
         },
         {
+          "player": "Drew Peterson",
+          "category": "active_roster",
+          "position": "SF",
+          "age": 27,
+          "contract_type": "NBA.com roster",
+          "cap_hit": null,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Nicolas Claxton",
           "category": "active_roster",
           "position": "C",
@@ -12405,6 +12420,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-14T01:10:13.892852+00:00",
+  "roster_synced_at": "2026-12-15T06:53:51.574195+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }

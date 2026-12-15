@@ -1,20 +1,11 @@
 {
- "generated": "2026-12-14 01:10",
+ "generated": "2026-12-15 06:53",
  "players": [
-  {
-   "name": "Luguentz Dort",
-   "team": "ATL",
-   "status": "Out",
-   "return_date": "2026-12-14",
-   "type": "Shoulder",
-   "detail": "Sprain",
-   "updated": "2026-12-14"
-  },
   {
    "name": "Jalen Johnson",
    "team": "ATL",
    "status": "Out",
-   "return_date": "2026-12-17",
+   "return_date": "2026-12-26",
    "type": "Ankle",
    "detail": "Sprain",
    "updated": "2026-12-14"
@@ -56,40 +47,40 @@
    "updated": "2026-09-21"
   },
   {
-   "name": "Neemias Queta",
-   "team": "BOS",
-   "status": "Out",
-   "return_date": "2026-12-14",
-   "type": "Rest",
-   "detail": null,
-   "updated": "2026-12-13"
-  },
-  {
-   "name": "Paul George",
-   "team": "BOS",
-   "status": "Out",
-   "return_date": "2026-12-14",
-   "type": "Rest",
-   "detail": null,
-   "updated": "2026-12-13"
-  },
-  {
    "name": "Payton Pritchard",
    "team": "BOS",
-   "status": "Out",
-   "return_date": "2026-12-14",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
    "type": "Personal",
    "detail": null,
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
-   "name": "Grant Nelson",
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Rest",
+   "detail": null,
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Mitchell Robinson",
+   "team": "BOS",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Rest",
+   "detail": null,
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Trey Murphy III",
    "team": "BKN",
-   "status": "Out",
-   "return_date": "2026-12-14",
-   "type": "Ankle",
-   "detail": "Sprain",
-   "updated": "2026-12-12"
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Knee",
+   "detail": null,
+   "updated": "2026-12-15"
   },
   {
    "name": "Moritz Wagner",
@@ -122,19 +113,10 @@
    "name": "Leonard Miller",
    "team": "CHI",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Illness",
    "detail": null,
-   "updated": "2026-12-13"
-  },
-  {
-   "name": "Norman Powell",
-   "team": "CHI",
-   "status": "Out",
-   "return_date": "2026-12-14",
-   "type": "Hamstring",
-   "detail": null,
-   "updated": "2026-12-12"
+   "updated": "2026-12-14"
   },
   {
    "name": "Caleb Wilson",
@@ -146,46 +128,37 @@
    "updated": "2026-12-10"
   },
   {
-   "name": "Norchad Omier",
-   "team": "CLE",
-   "status": "Out",
-   "return_date": "2027-01-13",
-   "type": "Foot",
-   "detail": "Surgery",
-   "updated": "2026-12-01"
-  },
-  {
    "name": "Nae'Qwan Tomlin",
    "team": "CLE",
    "status": "Out",
-   "return_date": "2026-12-15",
+   "return_date": "2027-01-06",
    "type": "Back",
    "detail": null,
-   "updated": "2026-11-30"
+   "updated": "2026-12-14"
+  },
+  {
+   "name": "P.J. Washington",
+   "team": "DAL",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Hand",
+   "detail": "Not Specified",
+   "updated": "2026-12-15"
   },
   {
    "name": "Kyrie Irving",
    "team": "DAL",
    "status": "Day-To-Day",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Thumb",
    "detail": "Not Specified",
-   "updated": "2026-12-13"
-  },
-  {
-   "name": "Moussa Cisse",
-   "team": "DAL",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-14",
-   "type": "Shoulder",
-   "detail": "Sprain",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
    "name": "Sergio de Larrea",
    "team": "DAL",
    "status": "Out",
-   "return_date": "2026-12-16",
+   "return_date": "2026-12-22",
    "type": "Knee",
    "detail": "Strain",
    "updated": "2026-12-13"
@@ -194,7 +167,7 @@
    "name": "Jett Howard",
    "team": "DAL",
    "status": "Day-To-Day",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Knee",
    "detail": null,
    "updated": "2026-12-13"
@@ -212,7 +185,7 @@
    "name": "Tarik Biberovic",
    "team": "DAL",
    "status": "Out",
-   "return_date": "2026-12-19",
+   "return_date": "2026-12-22",
    "type": "Heel",
    "detail": "Inflammation",
    "updated": "2026-12-01"
@@ -227,31 +200,31 @@
    "updated": "2026-12-02"
   },
   {
-   "name": "Paul Reed",
+   "name": "Jalen Duren",
    "team": "DET",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Ankle",
    "detail": "Sprain",
-   "updated": "2026-12-12"
+   "updated": "2026-12-14"
   },
   {
    "name": "Javonte Green",
    "team": "DET",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Groin",
    "detail": "Strain",
-   "updated": "2026-12-12"
+   "updated": "2026-12-14"
   },
   {
-   "name": "Jalen Duren",
+   "name": "Paul Reed",
    "team": "DET",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Ankle",
    "detail": "Sprain",
-   "updated": "2026-12-12"
+   "updated": "2026-12-14"
   },
   {
    "name": "Cade Cunningham",
@@ -270,24 +243,6 @@
    "type": "Knee",
    "detail": "Surgery",
    "updated": "2026-11-24"
-  },
-  {
-   "name": "Gary Payton II",
-   "team": "GSW",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-14",
-   "type": "Knee",
-   "detail": "Inflammation",
-   "updated": "2026-12-13"
-  },
-  {
-   "name": "Draymond Green",
-   "team": "GSW",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-14",
-   "type": "Shoulder",
-   "detail": "Not Specified",
-   "updated": "2026-12-13"
   },
   {
    "name": "Moses Moody",
@@ -317,22 +272,31 @@
    "updated": "2026-11-06"
   },
   {
-   "name": "Tyrese Haliburton",
-   "team": "IND",
-   "status": "Out",
-   "return_date": "2026-12-16",
-   "type": "Calf",
-   "detail": "Soreness",
-   "updated": "2026-12-13"
-  },
-  {
-   "name": "Johnny Furphy",
-   "team": "IND",
-   "status": "Out",
+   "name": "Fred VanVleet",
+   "team": "HOU",
+   "status": "Day-To-Day",
    "return_date": "2026-12-16",
    "type": "Knee",
    "detail": null,
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Alperen Sengun",
+   "team": "HOU",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Illness",
+   "detail": null,
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Tyrese Haliburton",
+   "team": "IND",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Calf",
+   "detail": "Soreness",
+   "updated": "2026-12-14"
   },
   {
    "name": "Quenton Jackson",
@@ -353,15 +317,6 @@
    "updated": "2026-10-28"
   },
   {
-   "name": "Yanic Konan Niederhauser",
-   "team": "LAC",
-   "status": "Out",
-   "return_date": "2026-12-13",
-   "type": "Toe",
-   "detail": "Soreness",
-   "updated": "2026-12-11"
-  },
-  {
    "name": "Bradley Beal",
    "team": "LAC",
    "status": "Out",
@@ -380,13 +335,31 @@
    "updated": "2026-08-26"
   },
   {
+   "name": "Bronny James",
+   "team": "LAL",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Illness",
+   "detail": null,
+   "updated": "2026-12-15"
+  },
+  {
    "name": "Luka Doncic",
    "team": "LAL",
    "status": "Day-To-Day",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Calf",
    "detail": "Bruise",
-   "updated": "2026-12-11"
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Karim Lopez",
+   "team": "MEM",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Hamstring",
+   "detail": "Strain",
+   "updated": "2026-12-15"
   },
   {
    "name": "Ty Jerome",
@@ -425,31 +398,22 @@
    "updated": "2026-11-07"
   },
   {
-   "name": "Pelle Larsson",
-   "team": "MIA",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-14",
-   "type": "Ankle",
-   "detail": null,
-   "updated": "2026-12-13"
-  },
-  {
-   "name": "Gary Trent Jr.",
-   "team": "MIL",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-14",
-   "type": "Groin",
-   "detail": "Soreness",
-   "updated": "2026-12-13"
-  },
-  {
    "name": "Kyle Kuzma",
    "team": "MIL",
    "status": "Day-To-Day",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Groin",
    "detail": "Soreness",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Jaime Jaquez Jr.",
+   "team": "MIL",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Ankle",
+   "detail": "Inflammation",
+   "updated": "2026-12-15"
   },
   {
    "name": "Myles Turner",
@@ -464,37 +428,28 @@
    "name": "Terrence Shannon Jr.",
    "team": "MIN",
    "status": "Day-To-Day",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Wrist",
    "detail": "Bruise",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
    "name": "Joan Beringer",
    "team": "MIN",
    "status": "Day-To-Day",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Knee",
-   "detail": "Soreness",
-   "updated": "2026-12-13"
-  },
-  {
-   "name": "LaMelo Ball",
-   "team": "MIN",
-   "status": "Out",
-   "return_date": "2026-12-14",
-   "type": "Ankle",
    "detail": "Sprain",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
    "name": "Jaylen Clark",
    "team": "MIN",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Hamstring",
    "detail": "Strain",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "name": "Donte DiVincenzo",
@@ -515,37 +470,46 @@
    "updated": "2026-10-29"
   },
   {
-   "name": "Karlo Matkovic",
-   "team": "NOP",
-   "status": "Out",
-   "return_date": "2026-12-13",
-   "type": "Achilles",
-   "detail": "Soreness",
-   "updated": "2026-12-13"
-  },
-  {
    "name": "Bennedict Mathurin",
    "team": "NOP",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Foot",
-   "detail": null,
-   "updated": "2026-12-13"
+   "detail": "Plantar Fasciitis",
+   "updated": "2026-12-14"
+  },
+  {
+   "name": "Karlo Matkovic",
+   "team": "NOP",
+   "status": "Out",
+   "return_date": "2026-12-16",
+   "type": "Achilles",
+   "detail": "Soreness",
+   "updated": "2026-12-14"
   },
   {
    "name": "Miles McBride",
    "team": "NYK",
-   "status": "Out",
-   "return_date": "2026-12-14",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
    "type": "Groin",
    "detail": null,
-   "updated": "2026-12-11"
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Mohamed Diawara",
+   "team": "NYK",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Calf",
+   "detail": "Not Specified",
+   "updated": "2026-12-15"
   },
   {
    "name": "Jordan Clarkson",
    "team": "NYK",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Foot",
    "detail": "Plantar Fasciitis",
    "updated": "2026-12-11"
@@ -553,11 +517,11 @@
   {
    "name": "Isaiah Hartenstein",
    "team": "OKC",
-   "status": "Out",
+   "status": "Day-To-Day",
    "return_date": "2026-12-16",
    "type": "Back",
    "detail": "Spasms",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "name": "Jalen Williams",
@@ -599,7 +563,7 @@
    "name": "Franz Wagner",
    "team": "ORL",
    "status": "Out",
-   "return_date": "2026-12-28",
+   "return_date": "2026-12-23",
    "type": "Ankle",
    "detail": "Sprain",
    "updated": "2026-12-13"
@@ -617,7 +581,7 @@
    "name": "Noah Penda",
    "team": "ORL",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Hamstring",
    "detail": "Strain",
    "updated": "2026-12-05"
@@ -626,7 +590,7 @@
    "name": "Jonathan Isaac",
    "team": "ORL",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Knee",
    "detail": "Not Specified",
    "updated": "2026-12-05"
@@ -635,19 +599,10 @@
    "name": "Paolo Banchero",
    "team": "ORL",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Ankle",
    "detail": "Sprain",
    "updated": "2026-12-04"
-  },
-  {
-   "name": "Dominick Barlow",
-   "team": "PHI",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-14",
-   "type": "Knee",
-   "detail": "Sprain",
-   "updated": "2026-12-13"
   },
   {
    "name": "Jaylen Brown",
@@ -656,7 +611,7 @@
    "return_date": "2026-12-17",
    "type": "Hamstring",
    "detail": null,
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "name": "Dean Wade",
@@ -677,22 +632,31 @@
    "updated": "2026-10-06"
   },
   {
-   "name": "Khaman Maluach",
-   "team": "PHX",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-14",
-   "type": "Ankle",
-   "detail": "Sprain",
-   "updated": "2026-12-14"
-  },
-  {
    "name": "Luke Kennard",
    "team": "PHX",
    "status": "Out",
    "return_date": "2026-12-16",
    "type": "Back",
    "detail": null,
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Collin Gillespie",
+   "team": "PHX",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Ankle",
+   "detail": "Sprain",
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "Koa Peat",
+   "team": "PHX",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Ankle",
+   "detail": "Soreness",
+   "updated": "2026-12-15"
   },
   {
    "name": "Mark Williams",
@@ -704,22 +668,31 @@
    "updated": "2026-09-11"
   },
   {
+   "name": "Jrue Holiday",
+   "team": "POR",
+   "status": "Out",
+   "return_date": "2026-12-17",
+   "type": "Shoulder",
+   "detail": "Strain",
+   "updated": "2026-12-15"
+  },
+  {
    "name": "Damian Lillard",
    "team": "POR",
    "status": "Out",
    "return_date": "2026-12-15",
    "type": "Calf",
    "detail": "Soreness",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
   },
   {
-   "name": "Jrue Holiday",
+   "name": "Toumani Camara",
    "team": "POR",
-   "status": "Out",
+   "status": "Day-To-Day",
    "return_date": "2026-12-15",
-   "type": "Shoulder",
-   "detail": "Strain",
-   "updated": "2026-12-12"
+   "type": "Illness",
+   "detail": null,
+   "updated": "2026-12-15"
   },
   {
    "name": "Vit Krejci",
@@ -742,11 +715,11 @@
   {
    "name": "Keegan Murray",
    "team": "SAC",
-   "status": "Out",
+   "status": "Day-To-Day",
    "return_date": "2026-12-16",
    "type": "Ankle",
    "detail": null,
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
   },
   {
    "name": "Ben Simmons",
@@ -760,20 +733,38 @@
   {
    "name": "Dylan Harper",
    "team": "SAS",
-   "status": "Out",
+   "status": "Day-To-Day",
    "return_date": "2026-12-15",
    "type": "Ankle",
    "detail": "Soreness",
-   "updated": "2026-12-13"
+   "updated": "2026-12-14"
+  },
+  {
+   "name": "Luke Kornet",
+   "team": "SAS",
+   "status": "Out",
+   "return_date": "2026-12-16",
+   "type": "Personal",
+   "detail": null,
+   "updated": "2026-12-14"
+  },
+  {
+   "name": "Jayden Quaintance",
+   "team": "SAS",
+   "status": "Out",
+   "return_date": "2027-01-01",
+   "type": "Knee",
+   "detail": "Surgery",
+   "updated": "2026-12-14"
   },
   {
    "name": "De'Aaron Fox",
    "team": "SAS",
    "status": "Out",
-   "return_date": "2026-12-15",
+   "return_date": "2027-01-06",
    "type": "Hamstring",
-   "detail": null,
-   "updated": "2026-12-12"
+   "detail": "Strain",
+   "updated": "2026-12-14"
   },
   {
    "name": "Keldon Johnson",
@@ -785,22 +776,22 @@
    "updated": "2026-12-10"
   },
   {
-   "name": "Jayden Quaintance",
-   "team": "SAS",
-   "status": "Out",
-   "return_date": "2026-12-15",
-   "type": "Knee",
-   "detail": "Surgery",
-   "updated": "2026-12-03"
-  },
-  {
    "name": "Collin Murray-Boyles",
    "team": "TOR",
-   "status": "Out",
-   "return_date": "2026-12-14",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
    "type": "Lower Leg",
    "detail": "Bruise",
-   "updated": "2026-12-13"
+   "updated": "2026-12-15"
+  },
+  {
+   "name": "RJ Barrett",
+   "team": "TOR",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Hamstring",
+   "detail": null,
+   "updated": "2026-12-15"
   },
   {
    "name": "Trayce Jackson-Davis",
@@ -812,13 +803,13 @@
    "updated": "2026-12-07"
   },
   {
-   "name": "Jaren Jackson Jr.",
+   "name": "Darryn Peterson",
    "team": "UTA",
-   "status": "Out",
-   "return_date": "2026-12-23",
-   "type": "Knee",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-16",
+   "type": "Thigh",
    "detail": "Not Specified",
-   "updated": "2026-12-14"
+   "updated": "2026-12-15"
   },
   {
    "name": "Josh Green",
@@ -830,19 +821,10 @@
    "updated": "2026-12-05"
   },
   {
-   "name": "Kyshawn George",
-   "team": "WAS",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-14",
-   "type": "Wrist",
-   "detail": "Bruise",
-   "updated": "2026-12-13"
-  },
-  {
    "name": "Tristan Vukcevic",
    "team": "WAS",
    "status": "Out",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "type": "Hip",
    "detail": "Pinched Nerve",
    "updated": "2026-12-02"
