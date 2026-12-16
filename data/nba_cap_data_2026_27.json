@@ -7485,6 +7485,21 @@
           "rights": null
         },
         {
+          "player": "Michael Porter Jr.",
+          "category": "active_roster",
+          "position": "SF",
+          "age": 28,
+          "contract_type": "DRK-EXT",
+          "cap_hit": 40806150,
+          "base_salary": 40806150,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 40806150,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "DeAndre Jordan",
           "category": "active_roster",
           "position": "C",
@@ -7586,21 +7601,6 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 15500000,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "Michael Porter Jr.",
-          "category": "active_roster",
-          "position": "SF",
-          "age": 28,
-          "contract_type": "DRK-EXT",
-          "cap_hit": 40806150,
-          "base_salary": 40806150,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 40806150,
           "qualifying_offer": null,
           "rights": null
         },
@@ -12420,6 +12420,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-15T06:53:51.574195+00:00",
+  "roster_synced_at": "2026-12-16T04:34:19.589098+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
