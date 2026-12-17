@@ -2931,6 +2931,21 @@
           "rights": null
         },
         {
+          "player": "Derrick Jones Jr.",
+          "category": "active_roster",
+          "position": "SF",
+          "age": 29,
+          "contract_type": null,
+          "cap_hit": 10476190,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Tyus Jones",
           "category": "active_roster",
           "position": "PG",
@@ -2942,6 +2957,21 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 3876529,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
+          "player": "Kris Dunn",
+          "category": "active_roster",
+          "position": "PG",
+          "age": 32,
+          "contract_type": null,
+          "cap_hit": 5684800,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
           "qualifying_offer": null,
           "rights": null
         },
@@ -3051,21 +3081,6 @@
           "rights": null
         },
         {
-          "player": "Zeke Nnaji",
-          "category": "active_roster",
-          "position": "PF",
-          "age": 26,
-          "contract_type": "RK-EXT",
-          "cap_hit": 7466667,
-          "base_salary": 7466667,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 7466667,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Cameron Johnson",
           "category": "active_roster",
           "position": "SF",
@@ -3096,17 +3111,17 @@
           "rights": null
         },
         {
-          "player": "Aaron Gordon",
+          "player": "Rui Hachimura",
           "category": "active_roster",
           "position": "PF",
-          "age": 31,
-          "contract_type": "VET-EXT",
-          "cap_hit": 31978037,
-          "base_salary": 31978037,
+          "age": 28,
+          "contract_type": null,
+          "cap_hit": 14000000,
+          "base_salary": null,
           "likely_incentives": null,
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
-          "guaranteed": 31978037,
+          "guaranteed": null,
           "qualifying_offer": null,
           "rights": null
         }
@@ -5150,36 +5165,6 @@
           "rights": null
         },
         {
-          "player": "Derrick Jones Jr.",
-          "category": "active_roster",
-          "position": "SF",
-          "age": 29,
-          "contract_type": null,
-          "cap_hit": 10476190,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "Kris Dunn",
-          "category": "active_roster",
-          "position": "PG",
-          "age": 32,
-          "contract_type": null,
-          "cap_hit": 5684800,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Darius Garland",
           "category": "active_roster",
           "position": "PG",
@@ -5255,6 +5240,21 @@
           "rights": "Bird"
         },
         {
+          "player": "Zeke Nnaji",
+          "category": "active_roster",
+          "position": "PF",
+          "age": 26,
+          "contract_type": "RK-EXT",
+          "cap_hit": 7466667,
+          "base_salary": 7466667,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 7466667,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Jordan Miller",
           "category": "active_roster",
           "position": "SF",
@@ -5300,21 +5300,6 @@
           "rights": null
         },
         {
-          "player": "Rui Hachimura",
-          "category": "active_roster",
-          "position": "PF",
-          "age": 28,
-          "contract_type": null,
-          "cap_hit": 14000000,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Max Strus",
           "category": "active_roster",
           "position": "SG",
@@ -5326,6 +5311,21 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 16660836,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
+          "player": "Aaron Gordon",
+          "category": "active_roster",
+          "position": "PF",
+          "age": 31,
+          "contract_type": "VET-EXT",
+          "cap_hit": 31978037,
+          "base_salary": 31978037,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 31978037,
           "qualifying_offer": null,
           "rights": null
         }
@@ -12420,6 +12420,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-16T04:34:19.589098+00:00",
+  "roster_synced_at": "2026-12-17T10:43:45.819009+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
