@@ -4850,6 +4850,21 @@
           "rights": null
         },
         {
+          "player": "Blake Wesley",
+          "category": "active_roster",
+          "position": "SG",
+          "age": 23,
+          "contract_type": "NBA.com roster",
+          "cap_hit": null,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Larry Nance Jr.",
           "category": "active_roster",
           "position": "PF",
@@ -12420,6 +12435,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-20T10:44:15.125248+00:00",
+  "roster_synced_at": "2026-12-21T10:43:02.006018+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
