@@ -2976,6 +2976,21 @@
           "rights": null
         },
         {
+          "player": "Rui Hachimura",
+          "category": "active_roster",
+          "position": "PF",
+          "age": 28,
+          "contract_type": null,
+          "cap_hit": 14000000,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Ryan Nembhard",
           "category": "active_roster",
           "position": "PG",
@@ -3107,21 +3122,6 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 50105628,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "Rui Hachimura",
-          "category": "active_roster",
-          "position": "PF",
-          "age": 28,
-          "contract_type": null,
-          "cap_hit": 14000000,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
           "qualifying_offer": null,
           "rights": null
         }
@@ -12435,6 +12435,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-22T10:42:50.371431+00:00",
+  "roster_synced_at": "2026-12-23T10:41:20.391792+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
