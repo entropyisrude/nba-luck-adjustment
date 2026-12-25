@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 10:44",
+ "generated": "2026-12-25 10:42",
  "players": [
   {
    "name": "Aaron Wiggins",
@@ -59,10 +59,10 @@
    "name": "Amari Williams",
    "team": "BOS",
    "status": "Out",
-   "return_date": "2026-12-25",
+   "return_date": "2026-12-28",
    "type": "Teeth",
    "detail": "Surgery",
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "name": "Nolan Traore",
@@ -227,13 +227,31 @@
    "updated": "2026-12-16"
   },
   {
+   "name": "Spencer Jones",
+   "team": "DEN",
+   "status": "Out",
+   "return_date": "2026-12-27",
+   "type": "Thumb",
+   "detail": "Sprain",
+   "updated": "2026-12-25"
+  },
+  {
    "name": "Trevon Brazile",
    "team": "DEN",
    "status": "Out",
-   "return_date": "2026-12-25",
+   "return_date": "2026-12-27",
    "type": "Thumb",
    "detail": "Sprain",
-   "updated": "2026-12-23"
+   "updated": "2026-12-25"
+  },
+  {
+   "name": "DeMar DeRozan",
+   "team": "DEN",
+   "status": "Out",
+   "return_date": "2027-01-02",
+   "type": "Personal",
+   "detail": null,
+   "updated": "2026-12-24"
   },
   {
    "name": "Jalen Duren",
@@ -266,10 +284,28 @@
    "name": "De'Anthony Melton",
    "team": "GSW",
    "status": "Out",
-   "return_date": "2026-12-25",
+   "return_date": "2026-12-27",
    "type": "Knee",
    "detail": "Soreness",
-   "updated": "2026-12-23"
+   "updated": "2026-12-25"
+  },
+  {
+   "name": "Draymond Green",
+   "team": "GSW",
+   "status": "Out",
+   "return_date": "2026-12-25",
+   "type": "Abdomen",
+   "detail": null,
+   "updated": "2026-12-25"
+  },
+  {
+   "name": "Stephen Curry",
+   "team": "GSW",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-25",
+   "type": "Elbow",
+   "detail": null,
+   "updated": "2026-12-25"
   },
   {
    "name": "Moses Moody",
@@ -344,6 +380,15 @@
    "updated": "2026-10-28"
   },
   {
+   "name": "Darius Garland",
+   "team": "LAC",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-26",
+   "type": "Ankle",
+   "detail": "Not Specified",
+   "updated": "2026-12-24"
+  },
+  {
    "name": "Keaton Wagler",
    "team": "LAC",
    "status": "Out",
@@ -382,11 +427,11 @@
   {
    "name": "Luka Doncic",
    "team": "LAL",
-   "status": "Day-To-Day",
-   "return_date": "2026-12-25",
+   "status": "Out",
+   "return_date": "2026-12-27",
    "type": "Quadriceps",
-   "detail": "Bruise",
-   "updated": "2026-12-24"
+   "detail": null,
+   "updated": "2026-12-25"
   },
   {
    "name": "Quinten Post",
@@ -488,31 +533,31 @@
    "updated": "2026-11-30"
   },
   {
-   "name": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "status": "Out",
-   "return_date": "2026-12-25",
-   "type": "Wrist",
-   "detail": "Bruise",
-   "updated": "2026-12-23"
-  },
-  {
-   "name": "Anthony Edwards",
-   "team": "MIN",
-   "status": "Out",
-   "return_date": "2026-12-28",
-   "type": "Knee",
-   "detail": "Surgery",
-   "updated": "2026-12-20"
-  },
-  {
    "name": "Donte DiVincenzo",
    "team": "MIN",
    "status": "Out",
-   "return_date": "2027-01-03",
+   "return_date": "2026-12-25",
    "type": "Achilles",
    "detail": "Surgery",
-   "updated": "2026-12-20"
+   "updated": "2026-12-24"
+  },
+  {
+   "name": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "status": "Out",
+   "return_date": "2026-12-27",
+   "type": "Wrist",
+   "detail": "Bruise",
+   "updated": "2026-12-24"
+  },
+  {
+   "name": "Bones Hyland",
+   "team": "MIN",
+   "status": "Out",
+   "return_date": "2026-12-27",
+   "type": "Ankle",
+   "detail": "Sprain",
+   "updated": "2026-12-24"
   },
   {
    "name": "Joan Beringer",
@@ -521,7 +566,25 @@
    "return_date": "2026-12-27",
    "type": "Knee",
    "detail": "Sprain",
-   "updated": "2026-12-16"
+   "updated": "2026-12-24"
+  },
+  {
+   "name": "Jonathan Kuminga",
+   "team": "MIN",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-25",
+   "type": "Foot",
+   "detail": null,
+   "updated": "2026-12-24"
+  },
+  {
+   "name": "Anthony Edwards",
+   "team": "MIN",
+   "status": "Out",
+   "return_date": "2027-01-18",
+   "type": "Knee",
+   "detail": "Surgery",
+   "updated": "2026-12-24"
   },
   {
    "name": "Zion Williamson",
@@ -554,19 +617,28 @@
    "name": "Miles McBride",
    "team": "NYK",
    "status": "Out",
-   "return_date": "2026-12-25",
+   "return_date": "2026-12-27",
    "type": "Groin",
    "detail": null,
-   "updated": "2026-12-22"
+   "updated": "2026-12-24"
   },
   {
    "name": "Landry Shamet",
    "team": "NYK",
    "status": "Out",
-   "return_date": "2026-12-25",
+   "return_date": "2026-12-27",
    "type": "Calf",
    "detail": null,
-   "updated": "2026-12-22"
+   "updated": "2026-12-24"
+  },
+  {
+   "name": "Jordan Clarkson",
+   "team": "NYK",
+   "status": "Out",
+   "return_date": "2026-12-25",
+   "type": "Foot",
+   "detail": "Plantar Fasciitis",
+   "updated": "2026-12-24"
   },
   {
    "name": "Mohamed Diawara",
@@ -578,31 +650,13 @@
    "updated": "2026-12-18"
   },
   {
-   "name": "Jordan Clarkson",
-   "team": "NYK",
-   "status": "Out",
-   "return_date": "2026-12-25",
-   "type": "Foot",
-   "detail": "Plantar Fasciitis",
-   "updated": "2026-12-16"
-  },
-  {
    "name": "Jaylin Williams",
    "team": "OKC",
    "status": "Out",
-   "return_date": "2026-12-25",
+   "return_date": "2026-12-27",
    "type": "Illness",
    "detail": null,
-   "updated": "2026-12-23"
-  },
-  {
-   "name": "Alex Caruso",
-   "team": "OKC",
-   "status": "Out",
-   "return_date": "2026-12-25",
-   "type": "Ankle",
-   "detail": "Sprain",
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "name": "Ajay Mitchell",
@@ -713,13 +767,22 @@
    "updated": "2026-12-11"
   },
   {
+   "name": "Adem Bona",
+   "team": "PHI",
+   "status": "Day-To-Day",
+   "return_date": "2026-12-25",
+   "type": "Hamstring",
+   "detail": "Soreness",
+   "updated": "2026-12-25"
+  },
+  {
    "name": "LeBron James",
    "team": "PHI",
-   "status": "Out",
+   "status": "Day-To-Day",
    "return_date": "2026-12-25",
    "type": "Back",
    "detail": null,
-   "updated": "2026-12-22"
+   "updated": "2026-12-25"
   },
   {
    "name": "Joel Embiid",
