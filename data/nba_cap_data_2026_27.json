@@ -6640,21 +6640,6 @@
           "rights": null
         },
         {
-          "player": "Gary Trent Jr.",
-          "category": "active_roster",
-          "position": "SG",
-          "age": 28,
-          "contract_type": "FA",
-          "cap_hit": 15200000,
-          "base_salary": 15200000,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 15200000,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Kel'el Ware",
           "category": "active_roster",
           "position": "C",
@@ -10007,6 +9992,21 @@
           "rights": "Non-Bird"
         },
         {
+          "player": "Gary Trent Jr.",
+          "category": "active_roster",
+          "position": "SG",
+          "age": 28,
+          "contract_type": "FA",
+          "cap_hit": 15200000,
+          "base_salary": 15200000,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 15200000,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Jrue Holiday",
           "category": "active_roster",
           "position": "PG",
@@ -12420,6 +12420,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-25T10:42:16.244806+00:00",
+  "roster_synced_at": "2026-12-26T10:43:33.241319+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
