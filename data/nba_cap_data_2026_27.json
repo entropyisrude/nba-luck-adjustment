@@ -2916,21 +2916,6 @@
           "rights": null
         },
         {
-          "player": "Derrick Jones Jr.",
-          "category": "active_roster",
-          "position": "SF",
-          "age": 29,
-          "contract_type": null,
-          "cap_hit": 10476190,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Tyus Jones",
           "category": "active_roster",
           "position": "PG",
@@ -2942,21 +2927,6 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 3876529,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "Kris Dunn",
-          "category": "active_roster",
-          "position": "PG",
-          "age": 32,
-          "contract_type": null,
-          "cap_hit": 5684800,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
           "qualifying_offer": null,
           "rights": null
         },
@@ -2987,21 +2957,6 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 2150917,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "DeMar DeRozan",
-          "category": "active_roster",
-          "position": "SG",
-          "age": 37,
-          "contract_type": "NBA.com roster",
-          "cap_hit": null,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
           "qualifying_offer": null,
           "rights": null
         },
@@ -3081,6 +3036,21 @@
           "rights": null
         },
         {
+          "player": "Kris Dunn",
+          "category": "active_roster",
+          "position": "PG",
+          "age": 32,
+          "contract_type": null,
+          "cap_hit": 5684800,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "Cameron Johnson",
           "category": "active_roster",
           "position": "SF",
@@ -3092,6 +3062,21 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 22500000,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
+          "player": "Derrick Jones Jr.",
+          "category": "active_roster",
+          "position": "SF",
+          "age": 29,
+          "contract_type": null,
+          "cap_hit": 10476190,
+          "base_salary": null,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": null,
           "qualifying_offer": null,
           "rights": null
         },
@@ -12420,6 +12405,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-28T10:43:00.007371+00:00",
+  "roster_synced_at": "2026-12-29T10:44:39.669001+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
