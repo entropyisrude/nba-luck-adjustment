@@ -3792,36 +3792,6 @@
           "rights": null
         },
         {
-          "player": "Moses Moody",
-          "category": "active_roster",
-          "position": "SG",
-          "age": 24,
-          "contract_type": "RK-EXT",
-          "cap_hit": 12500000,
-          "base_salary": 12500000,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 12500000,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
-          "player": "Kristaps Porzingis",
-          "category": "active_roster",
-          "position": "PF",
-          "age": 31,
-          "contract_type": "VET-EXT",
-          "cap_hit": 20000000,
-          "base_salary": 20000000,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 20000000,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Jimmy Butler",
           "category": "active_roster",
           "position": "SF",
@@ -3897,19 +3867,19 @@
           "rights": null
         },
         {
-          "player": "Draymond Green",
+          "player": "Anthony Davis",
           "category": "active_roster",
-          "position": "PF",
-          "age": 36.0,
-          "contract_type": "FA",
-          "cap_hit": 38839286,
-          "base_salary": null,
+          "position": "C",
+          "age": 33,
+          "contract_type": "VET-EXT",
+          "cap_hit": 58456566,
+          "base_salary": 58456566,
           "likely_incentives": null,
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
-          "guaranteed": null,
+          "guaranteed": 58456566,
           "qualifying_offer": null,
-          "rights": "Bird"
+          "rights": null
         },
         {
           "player": "Charles Bassey",
@@ -11978,6 +11948,21 @@
           "rights": null
         },
         {
+          "player": "Moses Moody",
+          "category": "active_roster",
+          "position": "SG",
+          "age": 24,
+          "contract_type": "RK-EXT",
+          "cap_hit": 12500000,
+          "base_salary": 12500000,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 12500000,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
           "player": "AJ Dybantsa",
           "category": "active_roster",
           "position": "SF",
@@ -12019,6 +12004,21 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": 4900560,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
+          "player": "Kristaps Porzingis",
+          "category": "active_roster",
+          "position": "PF",
+          "age": 31,
+          "contract_type": "VET-EXT",
+          "cap_hit": 20000000,
+          "base_salary": 20000000,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 20000000,
           "qualifying_offer": null,
           "rights": null
         },
@@ -12083,21 +12083,6 @@
           "rights": "Bird"
         },
         {
-          "player": "Kyshawn George",
-          "category": "active_roster",
-          "position": "SG",
-          "age": 23,
-          "contract_type": "RK-1ST",
-          "cap_hit": 3108000,
-          "base_salary": 3108000,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 3108000,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "John Ukomadu",
           "category": "active_roster",
           "position": "SF",
@@ -12109,6 +12094,21 @@
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
           "guaranteed": null,
+          "qualifying_offer": null,
+          "rights": null
+        },
+        {
+          "player": "Kyshawn George",
+          "category": "active_roster",
+          "position": "SG",
+          "age": 23,
+          "contract_type": "RK-1ST",
+          "cap_hit": 3108000,
+          "base_salary": 3108000,
+          "likely_incentives": null,
+          "unlikely_incentives": null,
+          "trade_bonus_proration": null,
+          "guaranteed": 3108000,
           "qualifying_offer": null,
           "rights": null
         },
@@ -12143,19 +12143,19 @@
           "rights": null
         },
         {
-          "player": "Anthony Davis",
+          "player": "Draymond Green",
           "category": "active_roster",
-          "position": "C",
-          "age": 33,
-          "contract_type": "VET-EXT",
-          "cap_hit": 58456566,
-          "base_salary": 58456566,
+          "position": "PF",
+          "age": 36.0,
+          "contract_type": "FA",
+          "cap_hit": 38839286,
+          "base_salary": null,
           "likely_incentives": null,
           "unlikely_incentives": null,
           "trade_bonus_proration": null,
-          "guaranteed": 58456566,
+          "guaranteed": null,
           "qualifying_offer": null,
-          "rights": null
+          "rights": "Bird"
         },
         {
           "player": "Will Riley",
@@ -12405,6 +12405,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2026-12-31T10:43:12.870981+00:00",
+  "roster_synced_at": "2027-01-01T10:44:10.310084+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
