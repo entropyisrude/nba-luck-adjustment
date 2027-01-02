@@ -11903,21 +11903,6 @@
           "rights": null
         },
         {
-          "player": "Tristan Vukcevic",
-          "category": "active_roster",
-          "position": "C",
-          "age": 23,
-          "contract_type": "ROS",
-          "cap_hit": 3000000,
-          "base_salary": 3000000,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": 3000000,
-          "qualifying_offer": null,
-          "rights": null
-        },
-        {
           "player": "Tre Mann",
           "category": "active_roster",
           "position": "PG",
@@ -12066,21 +12051,6 @@
           "guaranteed": 8649600,
           "qualifying_offer": null,
           "rights": null
-        },
-        {
-          "player": "Anthony Gill",
-          "category": "active_roster",
-          "position": "PF",
-          "age": 34.0,
-          "contract_type": "FA",
-          "cap_hit": 2449421,
-          "base_salary": null,
-          "likely_incentives": null,
-          "unlikely_incentives": null,
-          "trade_bonus_proration": null,
-          "guaranteed": null,
-          "qualifying_offer": null,
-          "rights": "Bird"
         },
         {
           "player": "John Ukomadu",
@@ -12405,6 +12375,6 @@
       "roster_source": "NBA.com official roster (synced)"
     }
   },
-  "roster_synced_at": "2027-01-01T10:44:10.310084+00:00",
+  "roster_synced_at": "2027-01-02T10:45:02.819427+00:00",
   "roster_source": "NBA.com team rosters; contracts from last Spotrac scrape"
 }
